@@ -42,8 +42,8 @@ const houses = [
         availability: "Available",
         amenities: ["Air-Conditioning", "Attached Bathroom", "Wardrobe", "Window", "Queen Bed", "Study Desk & Chair"],
         images: [
-          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Twin RM290 Rm550/b285d6e4-065f-484a-a2bb-58390afded36.jpg",
-          roomImages.master[1]  // Local path: "/images/hs1/room1-2.jpg"
+          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Twin RM290 Rm550/d2de46f2-6626-49eb-ae9b-1fa3cec14a06.jpg",
+          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Twin RM290 Rm550/b285d6e4-065f-484a-a2bb-58390afded36.jpg"
         ],
         description: "Spacious master room featuring a private attached bathroom, high-speed WiFi coverage, and plenty of natural daylight."
       },
