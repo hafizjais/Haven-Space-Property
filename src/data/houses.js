@@ -61,8 +61,8 @@ const houses = [
           "Study Desk & Chair"
         ],
         "images": [
-          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Twin RM290 Rm550/b285d6e4-065f-484a-a2bb-58390afded36.jpg",
-          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Twin RM290 Rm550/d2de46f2-6626-49eb-ae9b-1fa3cec14a06.jpg"
+          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Twin RM290 Rm550/d2de46f2-6626-49eb-ae9b-1fa3cec14a06.jpg",
+          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Twin RM290 Rm550/b285d6e4-065f-484a-a2bb-58390afded36.jpg"
         ],
         "description": "Bilik master yang luas dilengkapi bilik air peribadi, liputan WiFi berkelajuan tinggi dan pencahayaan semula jadi yang baik."
       },
@@ -99,8 +99,8 @@ const houses = [
           "Wardrobe"
         ],
         "images": [
-          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Besar Rm450/614006a9-a79b-4380-8fe9-4c8d0741c495.jpg",
-          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Besar Rm450/f83e7765-9d05-47a1-92d9-541c70ff5457.jpg"
+          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Besar Rm450/f83e7765-9d05-47a1-92d9-541c70ff5457.jpg",
+          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Besar Rm450/614006a9-a79b-4380-8fe9-4c8d0741c495.jpg"
         ],
         "description": "Bilik single bajet yang kompak. Kelengkapan asas disediakan, sesuai untuk mereka yang inginkan kehidupan minimalis."
       },

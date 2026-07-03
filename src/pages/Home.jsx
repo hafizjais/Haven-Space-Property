@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { Search, Shield, Zap, Sparkles, Coins, ArrowRight } from 'lucide-react';
+import { motion } from 'framer-motion';
 import houses from '../data/houses';
 import RoomCard from '../components/RoomCard';
 import HouseCard from '../components/HouseCard';
@@ -60,10 +61,56 @@ export default function Home() {
     <div className="space-y-20 pb-20">
 
       {/* 1. HERO SECTION */}
-      <section className="relative bg-gradient-to-b from-cream-200/50 via-cream-100 to-cream-50 pt-16 pb-24 rounded-b-[2rem] border-b border-cream-200/60 overflow-hidden">
-        {/* Subtle decorative background circles */}
-        <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-96 h-96 rounded-full bg-sage-50/60 blur-3xl -z-10" />
-        <div className="absolute top-1/3 right-1/4 w-80 h-80 rounded-full bg-terracotta-50/60 blur-3xl -z-10" />
+      <section className="relative bg-gradient-to-b from-cream-200/50 via-cream-100 to-cream-50 pt-16 pb-24 rounded-b-[2rem] border-b border-cream-200/60 overflow-hidden z-0">
+        {/* Animated background blobs */}
+        <motion.div
+          className="absolute w-96 h-96 rounded-full bg-sage-50/80 blur-3xl -z-10"
+          animate={{
+            x: [-20, 20, -20],
+            y: [-15, 30, -15],
+            scale: [1, 1.1, 1],
+          }}
+          transition={{
+            duration: 12,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+          style={{
+            left: "15%",
+            top: "20%",
+          }}
+        />
+        <motion.div
+          className="absolute w-80 h-80 rounded-full bg-terracotta-50/70 blur-3xl -z-10"
+          animate={{
+            x: [30, -30, 30],
+            y: [20, -20, 20],
+            scale: [1, 1.15, 1],
+          }}
+          transition={{
+            duration: 15,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+          style={{
+            right: "15%",
+            top: "10%",
+          }}
+        />
+
+        {/* Floating subtle wireframe shapes for refined modern look */}
+        <motion.div
+          className="absolute w-12 h-12 rounded-full border border-sage-200/50 -z-10 hidden sm:block"
+          style={{ left: "10%", top: "35%" }}
+          animate={{ y: [0, -15, 0], rotate: 360 }}
+          transition={{ duration: 10, repeat: Infinity, ease: "linear" }}
+        />
+        <motion.div
+          className="absolute w-8 h-8 border border-terracotta-200/40 rounded-lg -z-10 hidden sm:block"
+          style={{ right: "12%", top: "25%" }}
+          animate={{ y: [0, 12, 0], rotate: -360 }}
+          transition={{ duration: 12, repeat: Infinity, ease: "linear" }}
+        />
 
         <div className="max-w-4xl mx-auto px-4 text-center">
           {/* Badge */}
