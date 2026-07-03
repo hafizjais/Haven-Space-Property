@@ -113,8 +113,8 @@ export default function BrowseRooms() {
     }
   };
 
-  const roomTypes = ['Master Room', 'Medium Room', 'Single Room', 'Sharing Room'];
-  const availabilityTypes = ['Available', 'Occupied', 'Reserved'];
+  const roomTypes = Array.from(new Set(allRooms.map(room => room.type))).filter(Boolean);
+  const availabilityTypes = ['Available', 'Not Available'];
 
   // Filter sidebar element
   const SidebarContent = () => (
@@ -281,7 +281,7 @@ export default function BrowseRooms() {
       {/* Main Grid Section */}
       <div className="grid grid-cols-1 md:grid-cols-4 gap-8 items-start">
         {/* Desktop Filter Sidebar */}
-        <aside className="hidden md:block bg-white border border-cream-200/80 rounded-2xl p-6 shadow-sm sticky top-24">
+        <aside className="hidden md:block bg-white border border-cream-200/80 rounded-2xl p-6 shadow-sm sticky top-24 max-h-[calc(100vh-8rem)] overflow-y-auto pr-2">
           <h2 className="text-sm font-bold text-charcoal border-b border-cream-200/60 pb-3 mb-4">
             Filter Catalog
           </h2>
