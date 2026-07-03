@@ -145,7 +145,7 @@ export default function RoomDetail() {
               houseCode={house.code}
               houseName={house.name}
               price={room.price}
-              label="Inquire via WhatsApp Now"
+              label="Whatsapp Sekarang"
               className="w-full text-sm py-3.5 shadow-lg"
             />
             <p className="text-[10px] text-center text-charcoal-400 leading-normal font-light">

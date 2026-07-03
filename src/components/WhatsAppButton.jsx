@@ -9,11 +9,11 @@ const BUSINESS_NUMBER = "60138968430";
 export function getWhatsAppUrl({ roomType, houseCode, houseName, price }) {
   if (!roomType) {
     // Default fallback general inquiry message
-    const defaultMsg = "Hi, I would like to inquire about properties available at Haven Space Property.";
+    const defaultMsg = "Halo, saya berminat untuk bertanya mengenai bilik/rumah sewa di Haven Space Property.";
     return `https://wa.me/${BUSINESS_NUMBER}?text=${encodeURIComponent(defaultMsg)}`;
   }
   
-  const template = `Hi, I'm interested in ${roomType} at ${houseCode} - ${houseName}, priced at RM${price}/month. Is it still available?`;
+  const template = `Halo, saya berminat dengan ${roomType} di ${houseCode} - ${houseName} (RM${price}/sebulan). Adakah bilik ini masih kosong?`;
   return `https://wa.me/${BUSINESS_NUMBER}?text=${encodeURIComponent(template)}`;
 }
 
@@ -29,7 +29,7 @@ export default function WhatsAppButton({
   houseCode = '', 
   houseName = '', 
   price = 0,
-  label = 'Inquire via WhatsApp',
+  label = 'Tanya via WhatsApp',
   className = ''
 }) {
   const url = getWhatsAppUrl({ roomType, houseCode, houseName, price });
@@ -41,11 +41,11 @@ export default function WhatsAppButton({
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 z-50 flex items-center justify-center bg-emerald-500 hover:bg-emerald-600 active:scale-95 text-white p-4 rounded-full shadow-2xl transition-all duration-300 group hover:pr-6"
-        aria-label="Contact us on WhatsApp"
+        aria-label="Hubungi kami di WhatsApp"
       >
         <MessageCircle className="w-6 h-6 fill-current" />
         <span className="max-w-0 overflow-hidden whitespace-nowrap font-medium text-sm transition-all duration-300 group-hover:max-w-xs group-hover:ml-2">
-          Chat with Us
+          Hubungi Kami
         </span>
       </a>
     );

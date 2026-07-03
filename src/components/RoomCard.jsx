@@ -109,7 +109,7 @@ export default function RoomCard({ room, houseCode, houseName }) {
             houseCode={houseCode}
             houseName={houseName}
             price={room.price}
-            label="Inquire"
+            label="Whatsapp"
             className="text-xs py-2.5 px-3"
           />
         </div>

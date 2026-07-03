@@ -211,7 +211,7 @@ const houses = [
         "roomNo": "Bilik Medium",
         "type": "Katil Single",
         "price": 450,
-        "availability": "Reserved",
+        "availability": "Occupied",
         "amenities": [
           "Fan",
           "Wardrobe",
@@ -449,10 +449,9 @@ const houses = [
     "facilities": [
       "Swimming Pool",
       "24/7 Security Guards",
-      "Parking Space",
+      "24/7 Self-Laundry",
       "Convenience Store",
       "Washing Machine",
-      "Kitchen Stove",
       "Refrigerator",
       "Water Filter"
     ],
@@ -462,7 +461,7 @@ const houses = [
         "roomNo": "Bilik Master",
         "type": "Katil Queen",
         "price": 650,
-        "availability": "Available",
+        "availability": "Occupied",
         "amenities": [
           "Air-Conditioning",
           "Private Bathroom with water heater",
@@ -481,7 +480,7 @@ const houses = [
         "roomNo": "Bilik Besar 1 (Balkoni)",
         "type": "Katil Queen",
         "price": 650,
-        "availability": "Reserved",
+        "availability": "Available",
         "amenities": [
           "Air-Conditioning",
           "Shared Bathroom with water heater",
@@ -500,7 +499,7 @@ const houses = [
         "roomNo": "Bilik Besar 2",
         "type": "Katil Queen",
         "price": 590,
-        "availability": "Available",
+        "availability": "Occupied",
         "amenities": [
           "Study desk",
           "Queen Bed",
@@ -518,7 +517,7 @@ const houses = [
         "roomNo": "Bilik Single 1",
         "type": "Bilik Single",
         "price": 490,
-        "availability": "Available",
+        "availability": "Occupied",
         "amenities": [
           "Ceiling Fan",
           "Single Bed",
@@ -573,12 +572,12 @@ const houses = [
     "facilities": [
       "Swimming Pool",
       "24/7 Security Guards",
-      "Parking Space",
+      "24/7 Self-Laundry",
       "Convenience Store",
       "Washing Machine",
-      "Kitchen Stove",
       "Refrigerator",
-      "Water Filter"
+      "Water Filter",
+      "Wi-Fi"
     ],
     "rooms": [
       {
@@ -586,7 +585,7 @@ const houses = [
         "roomNo": "Bilik Master",
         "type": "Katil Queen",
         "price": 650,
-        "availability": "Available",
+        "availability": "Occupied",
         "amenities": [
           "WiFi",
           "Air-Conditioning",
@@ -607,7 +606,7 @@ const houses = [
         "roomNo": "Bilik Besar 1 (Balkoni)",
         "type": "Katil Queen",
         "price": 650,
-        "availability": "Available",
+        "availability": "Occupied",
         "amenities": [
           "Air-Conditioning",
           "Shared Bathroom with water heater",
@@ -642,7 +641,7 @@ const houses = [
         "roomNo": "Bilik Single 1",
         "type": "Bilik Single",
         "price": 490,
-        "availability": "Available",
+        "availability": "Occupied",
         "amenities": [
           "Ceiling Fan",
           "Single Bed",

@@ -92,7 +92,7 @@ export default function HouseDetail() {
                 className="flex-grow inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold text-xs py-3 rounded-xl transition-all shadow-md active:scale-98"
               >
                 <MessageCircle className="w-4 h-4 fill-current" />
-                <span>Inquire About House Availability</span>
+                <span>Hubungi via WhatsApp</span>
               </a>
             </div>
           </div>
@@ -107,7 +107,7 @@ export default function HouseDetail() {
         <div className="lg:col-span-1 bg-white rounded-2xl border border-cream-200/80 p-6 shadow-sm flex flex-col">
           <h3 className="text-base font-bold text-charcoal border-b border-cream-200/60 pb-3 mb-4 flex items-center space-x-1.5">
             <Info className="w-5 h-5 text-sage-600" />
-            <span>Shared House Facilities</span>
+            <span>Kemudahan Kongsi Rumah</span>
           </h3>
           <ul className="space-y-3 flex-grow">
             {house.facilities.map((fac, index) => (
