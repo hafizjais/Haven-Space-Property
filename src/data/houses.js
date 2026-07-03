@@ -199,10 +199,10 @@ const houses = [
           "Wardrobe"
         ],
         "images": [
-          "/images/HS 2 - Blok D Pulai Utama/Bilik Rooftop RM350/07e95f31-02d0-4101-a31e-66d209e805ed.jpg",
+          "/images/HS 2 - Blok D Pulai Utama/Bilik Rooftop RM350/ac3ce0df-0543-4ecc-a496-2e54f4a520e5.jpg",
           "/images/HS 2 - Blok D Pulai Utama/Bilik Rooftop RM350/52981de9-3c51-4799-9fcf-d40a9033e9b6.jpg",
           "/images/HS 2 - Blok D Pulai Utama/Bilik Rooftop RM350/ab4e0c21-6ea9-4832-92b8-c06b13e4091a.jpg",
-          "/images/HS 2 - Blok D Pulai Utama/Bilik Rooftop RM350/ac3ce0df-0543-4ecc-a496-2e54f4a520e5.jpg"
+          "/images/HS 2 - Blok D Pulai Utama/Bilik Rooftop RM350/07e95f31-02d0-4101-a31e-66d209e805ed.jpg"
         ],
         "description": "Bilik kecil di rooftop. Keluasan bilik agak sempit dan panas pada waktu siang tetapi air-conditioning disediakan."
       },
@@ -280,7 +280,7 @@ const houses = [
         "roomNo": "Bilik Besar",
         "type": "Katil Queen",
         "price": 590,
-        "availability": "Available",
+        "availability": "Not Available",
         "amenities": [
           "Air-Conditioning",
           "Queen Bed",
