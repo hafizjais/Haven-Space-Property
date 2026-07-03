@@ -158,7 +158,7 @@ const houses = [
         "roomNo": "Bilik Master Twin",
         "type": "Dua Katil Single",
         "price": 550,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "Air-Conditioning",
           "Wardrobe",
@@ -176,7 +176,7 @@ const houses = [
         "roomNo": "Bilik Biasa",
         "type": "Katil Single",
         "price": 390,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "Air-Conditioning",
           "Single Bed",
@@ -211,7 +211,7 @@ const houses = [
         "roomNo": "Bilik Medium",
         "type": "Katil Single",
         "price": 450,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "Fan",
           "Wardrobe",
@@ -259,7 +259,7 @@ const houses = [
         "roomNo": "Bilik Master",
         "type": "Katil Single",
         "price": 650,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "Air-Conditioning",
           "Private Bathroom",
@@ -298,7 +298,7 @@ const houses = [
         "roomNo": "Bilik Kecil",
         "type": "Katil Single",
         "price": 450,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "No air-conditioning",
           "Single Bed",
@@ -316,7 +316,7 @@ const houses = [
         "roomNo": "Bilik Twin Sharing",
         "type": "Dua Katil Single",
         "price": 550,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "Air-conditioning",
           "Two Single Beds",
@@ -380,7 +380,7 @@ const houses = [
         "roomNo": "Bilik Besar",
         "type": "Katil Queen",
         "price": 590,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "Queen Bed",
           "Ceiling Fan",
@@ -398,7 +398,7 @@ const houses = [
         "roomNo": "Bilik Kecil 1",
         "type": "Bilik Single",
         "price": 490,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "Fan",
           "Single Bed",
@@ -415,7 +415,7 @@ const houses = [
         "roomNo": "Bilik Kecil 2",
         "type": "Bilik Single",
         "price": 370,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "Portable Fan",
           "Single Bed",
@@ -461,7 +461,7 @@ const houses = [
         "roomNo": "Bilik Master",
         "type": "Katil Queen",
         "price": 650,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "Air-Conditioning",
           "Private Bathroom with water heater",
@@ -499,7 +499,7 @@ const houses = [
         "roomNo": "Bilik Besar 2",
         "type": "Katil Queen",
         "price": 590,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "Study desk",
           "Queen Bed",
@@ -517,7 +517,7 @@ const houses = [
         "roomNo": "Bilik Single 1",
         "type": "Bilik Single",
         "price": 490,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "Ceiling Fan",
           "Single Bed",
@@ -537,7 +537,7 @@ const houses = [
         "roomNo": "Bilik Medium",
         "type": "Tiada gambar disediakan",
         "price": 550,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "Ceiling Fan",
           "Wardrobe",
@@ -585,7 +585,7 @@ const houses = [
         "roomNo": "Bilik Master",
         "type": "Katil Queen",
         "price": 650,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "WiFi",
           "Air-Conditioning",
@@ -606,7 +606,7 @@ const houses = [
         "roomNo": "Bilik Besar 1 (Balkoni)",
         "type": "Katil Queen",
         "price": 650,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "Air-Conditioning",
           "Shared Bathroom with water heater",
@@ -624,7 +624,7 @@ const houses = [
         "roomNo": "Bilik Besar 2",
         "type": "Katil Queen",
         "price": 590,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "Study desk",
           "Queen Bed",
@@ -641,7 +641,7 @@ const houses = [
         "roomNo": "Bilik Single 1",
         "type": "Bilik Single",
         "price": 490,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "Ceiling Fan",
           "Single Bed",
@@ -657,7 +657,7 @@ const houses = [
         "roomNo": "Bilik Medium",
         "type": "Tiada gambar disediakan",
         "price": 550,
-        "availability": "Occupied",
+        "availability": "Not Available",
         "amenities": [
           "Ceiling Fan",
           "Wardrobe",

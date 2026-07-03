@@ -36,23 +36,23 @@ export default function Home() {
   const trustSignals = [
     {
       icon: Shield,
-      title: 'Senarai Disahkan',
-      desc: 'Tiada iklan palsu atau gambar hiasan. Berurusan terus dengan pengurus hartanah.',
+      title: 'Verified Listings',
+      desc: 'No ghost listings or fake photos. Deal directly with us.',
     },
     {
       icon: Zap,
-      title: 'Sokongan Pantas',
-      desc: 'Pasukan penyelenggaraan berdedikasi bersedia menyelesaikan masalah rumah dengan cepat.',
+      title: 'Fast Support',
+      desc: 'Dedicated maintenance team resolving house repairs and issues quickly.',
     },
     {
       icon: Sparkles,
-      title: 'Lengkap Perabot',
-      desc: 'Masuk segera dengan katil, almari pakaian, meja belajar, dan dapur disediakan.',
+      title: 'Fully Furnished',
+      desc: 'Move in immediately with beds, wardrobes, study stations, and kitchen setups.',
     },
     {
       icon: Coins,
-      title: 'Deposit 1 Bulan',
-      desc: 'Kadar kemasukan mesra bajet dengan deposit serendah satu bulan sahaja.',
+      title: '1-Month Deposit',
+      desc: 'Affordable move-in rates with as low as one month deposit.',
     },
   ];
 
@@ -166,12 +166,10 @@ export default function Home() {
               const Icon = sig.icon;
               return (
                 <div key={idx} className="bg-white p-6 rounded-2xl border border-cream-200 shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center space-x-3.5 mb-4">
-                    <div className="w-10 h-10 rounded-xl bg-sage-100 flex items-center justify-center flex-shrink-0">
-                      <Icon className="w-5 h-5 text-sage-600" />
-                    </div>
-                    <h3 className="text-base font-semibold text-charcoal leading-snug">{sig.title}</h3>
+                  <div className="w-10 h-10 rounded-xl bg-sage-100 flex items-center justify-center mb-4">
+                    <Icon className="w-5 h-5 text-sage-600" />
                   </div>
+                  <h3 className="text-base font-semibold text-charcoal mb-2">{sig.title}</h3>
                   <p className="text-xs text-charcoal-500 leading-relaxed font-light">{sig.desc}</p>
                 </div>
               );
