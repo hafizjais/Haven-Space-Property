@@ -56,9 +56,8 @@ export default function WhatsAppButton({
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      className={`inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-medium px-5 py-2.5 rounded-lg shadow-md hover:shadow-lg active:scale-98 transition-all duration-200 ${className}`}
+      className={`inline-flex items-center justify-center bg-emerald-500 hover:bg-emerald-600 text-white font-medium px-5 py-2.5 rounded-lg shadow-md hover:shadow-lg active:scale-98 transition-all duration-200 ${className}`}
     >
-      <MessageCircle className="w-5 h-5 fill-current" />
       <span>{label}</span>
     </a>
   );
