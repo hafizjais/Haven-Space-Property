@@ -144,7 +144,7 @@ export default function Home() {
 
           {/* Description */}
           <p className="text-base sm:text-lg md:text-xl text-charcoal-600 font-light leading-relaxed max-w-2xl mx-auto mb-10">
-            Browse fully furnished, budget-friendly student and professional co-living rooms near UTM Skudai, Kangkar Pulai, and Selesa Jaya.
+            Browse fully furnished, budget-friendly student and professional   co-living rooms near UTM Skudai, Kangkar Pulai, and Selesa Jaya.
           </p>
 
           {/* Integrated Search Bar */}
@@ -270,7 +270,7 @@ export default function Home() {
               Sedia untuk Menempah Bilik Pilihan Anda?
             </h2>
             <p className="text-sm sm:text-base text-sage-200 font-light">
-              Sembang terus dengan admin kami di WhatsApp. Pantas dan telus.
+              Sembang terus dengan admin kami di WhatsApp
             </p>
           </div>
 
