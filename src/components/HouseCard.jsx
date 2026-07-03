@@ -16,7 +16,7 @@ export default function HouseCard({ house }) {
       {/* Cover Image */}
       <div className="relative w-full md:w-2/5 aspect-[16/10] md:aspect-auto overflow-hidden bg-cream-200">
         <img
-          src={house.coverImage}
+          src={house.coverImages && house.coverImages.length > 0 ? house.coverImages[0] : 'https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80'}
           alt={house.name}
           loading="lazy"
           className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"

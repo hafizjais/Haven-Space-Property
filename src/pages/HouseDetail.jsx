@@ -5,6 +5,7 @@ import houses from '../data/houses';
 import RoomCard from '../components/RoomCard';
 import Breadcrumb from '../components/Breadcrumb';
 import MapEmbed from '../components/MapEmbed';
+import ImageGallery from '../components/ImageGallery';
 
 export default function HouseDetail() {
   const { houseId } = useParams();
@@ -55,16 +56,12 @@ export default function HouseDetail() {
       <section className="bg-white rounded-3xl overflow-hidden border border-cream-200/80 shadow-md">
         <div className="grid grid-cols-1 lg:grid-cols-2">
           
-          {/* Cover image */}
-          <div className="relative aspect-video lg:aspect-auto min-h-[300px] lg:h-full bg-cream-200">
-            <img 
-              src={house.coverImage} 
-              alt={house.name} 
-              className="w-full h-full object-cover"
-            />
-            <div className="absolute top-4 left-4 bg-sage-600 text-white text-xs font-semibold px-3 py-1.5 rounded-lg shadow-md">
+          {/* Cover images gallery */}
+          <div className="relative p-6 bg-cream-50/50 flex flex-col justify-center border-b lg:border-b-0 lg:border-r border-cream-200/60 min-h-[300px]">
+            <div className="absolute top-10 left-10 bg-sage-600 text-white text-xs font-semibold px-3 py-1.5 rounded-lg shadow-md z-10">
               {house.code}
             </div>
+            <ImageGallery images={house.coverImages} title={house.name} />
           </div>
 
           {/* Core Info */}

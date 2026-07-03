@@ -27,7 +27,13 @@ const houses = [
     name: "Blok B2 Kangkar Pulai",
     fullTitle: "HS 1 - Blok B2 Kangkar Pulai",
     address: "04-01, Blok B2, Flat Jentayu, Kangkar Pulai, Johor Bahru, Johor",
-    coverImage: "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80", // Local path: "/images/hs1/cover.jpg"
+    coverImages: [
+      "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Ruang luar/a7df5718-62da-4cce-aad1-062dcc073cd8.jpg",
+      "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Ruang luar/1c496123-8a05-436f-a8ca-4831054168a1.jpg",
+      "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Ruang luar/7e4b90dc-3e5a-4c1d-badd-5d8a18a4e0a0.jpg",
+      "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Ruang luar/7ec32d3d-be68-4ac5-8afc-1e94ca4228d1.jpg",
+      "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Ruang luar/bfc266c1-d035-43e8-b783-f0fa735d567c.jpg"
+    ],
     description: "Comfortable shared house in a quiet residential area in Kangkar Pulai. Perfect for UTM students or working professionals nearby, with easy access to local shops, eateries, and public transport.",
     location: {
       mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3988.3529902909468!2d103.58221007496616!3d1.5528949984325942!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMcKwMzMnMTAuNCJOIDEwM8KwMzUnMDUuMiJF!5e0!3m2!1sen!2smy!4v1782544133447!5m2!1sen!2smy"
@@ -55,7 +61,8 @@ const houses = [
         availability: "Not Available",
         amenities: ["Air-Conditioning", "Shared Bathroom", "Wardrobe", "Single Bed", "Window", "Study Desk"],
         images: [
-          roomImages.medium[0] // Local path: "/images/hs1/room2-1.jpg"
+          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Biasa RM390/fd8db5eb-cba4-44f9-a6f3-4627a8849750.jpg",
+          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Biasa RM390/a34a33f0-4bcb-48d7-aa50-7f66b063cb12.jpg"
         ],
         description: "Cozy medium room equipped with efficient cooling. Ideal for working professionals or senior students seeking a quiet environment."
       },
@@ -67,7 +74,8 @@ const houses = [
         availability: "Available",
         amenities: ["Fan", "Shared Bathroom", "Single Bed", "Wardrobe"],
         images: [
-          roomImages.single[0] // Local path: "/images/hs1/room3-1.jpg"
+          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Besar Rm450/f83e7765-9d05-47a1-92d9-541c70ff5457.jpg",
+          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Besar Rm450/614006a9-a79b-4380-8fe9-4c8d0741c495.jpg"
         ],
         description: "Compact and budget-friendly single room. Standard furnishings provided, perfect for minimalist living."
       },
@@ -79,7 +87,8 @@ const houses = [
         availability: "Not Available",
         amenities: ["Air-Conditioning", "Shared Bathroom", "Wardrobe", "Single Bed", "Window"],
         images: [
-          roomImages.single[1] // Local path: "/images/hs1/room4-1.jpg"
+          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Kecil RM350/2d3d204b-e3c1-4fa9-9ff4-2b847cf5ecea.jpg",
+          "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Kecil RM350/6ef19df0-7243-4604-a948-f5cf7ff7a6e8.jpg"
         ],
         description: "Bright, fully-furnished single room with air-conditioning. Situated near the kitchen and common dining area."
       }
@@ -91,7 +100,9 @@ const houses = [
     name: "Blok D Pulai Utama",
     fullTitle: "HS 2 - Blok D Pulai Utama",
     address: "D04-11, Jalan Pulai 84/3, Taman Pulai Utama",
-    coverImage: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80", // Local: "/images/hs2/cover.jpg"
+    coverImages: [
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80"
+    ], // Local: "/images/hs2/cover.jpg"
     description: "Centrally located apartment unit in Taman Pulai Utama, Johor Bahru. In close proximity to AEON Taman Universiti, food courts, and less than a 5-minute drive to UTM Main Campus.",
     location: {
       mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3988.378147884128!2d103.6154060749661!3d1.539505998446092!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMcKwMzInMjIuMiJOIDEwM8KwMzcnMDQuNyJF!5e0!3m2!1sen!2smy!4v1782567730229!5m2!1sen!2smy"
@@ -146,7 +157,9 @@ const houses = [
     name: "Blok C Pulai Flora",
     fullTitle: "HS 3 - Blok C Pulai Flora",
     address: "Jalan Flora 1, Taman Pulai Flora, 81300 Skudai, Johor",
-    coverImage: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80",
+    coverImages: [
+      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80"
+    ],
     description: "Quiet residential flat in the premium Pulai Flora housing district. Walking distance to Pulai Springs Resort and nearby shop offices offering convenience stores, clinics, and local restaurants.",
     location: {
       mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3988.3579567190905!2d103.61943407496615!3d1.5502609984352513!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMcKwMzMnMDAuOSJOIDEwM8KwMzcnMTkuMiJF!5e0!3m2!1sen!2smy!4v1782569739416!5m2!1sen!2smy"
@@ -201,7 +214,9 @@ const houses = [
     name: "Blok J Pulai Utama",
     fullTitle: "HS 4 - Blok J Pulai Utama",
     address: "J03-03, Jalan Pulai 83/2, Taman Pulai Utama, 81300 Skudai, Johor Bahru, Johor",
-    coverImage: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+    coverImages: [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+    ],
     description: "Spacious town-apartment situated in the popular Taman Pulai Utama area. Walking distance to U-Mall Shopping Centre, giant supermarkets, local dry cleaners, and UTM buses routes.",
     location: {
       mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3988.376136027578!2d103.61562007496609!3d1.5405809984450058!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMcKwMzInMjYuMSJOIDEwM8KwMzcnMDUuNSJF!5e0!3m2!1sen!2smy!4v1782571334582!5m2!1sen!2smy"
@@ -256,7 +271,9 @@ const houses = [
     name: "Blok B Villa Krystal",
     fullTitle: "HS 5 - Blok B Villa Krystal",
     address: "Blok B-18-13, Villa Krystal, Jalan Silat Lincah, Bandar Selesa Jaya, 81300 Skudai, Johor Bahru, Johor",
-    coverImage: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+    coverImages: [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+    ],
     description: "Apartment in Selesa Jaya, Johor. Residents enjoy strict 24/7 security card access, high floor breeze, an outdoor swimming pool, and direct parking options.",
     location: {
       mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3988.4690143842854!2d103.63210707496606!3d1.490144998495875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMcKwMjknMjQuNSJOIDEwM8KwMzgnMDQuOSJF!5e0!3m2!1sen!2smy!4v1782572586642!5m2!1sen!2smy"
@@ -321,7 +338,9 @@ const houses = [
     name: "Blok C Villa Krystal",
     fullTitle: "HS 6 - Blok C Villa Krystal",
     address: "Blok C-16-01, Villa Krystal, Jalan Silat Lincah, Bandar Selesa Jaya, 81300 Skudai, Johor Bahru, Johor",
-    coverImage: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+    coverImages: [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+    ],
     description: "Apartment in Selesa Jaya, Johor. Residents enjoy strict 24/7 security card access, high floor breeze, an outdoor swimming pool, and direct parking options.",
     location: {
       mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3988.4690143842854!2d103.63210707496606!3d1.490144998495875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMcKwMjknMjQuNSJOIDEwM8KwMzgnMDQuOSJF!5e0!3m2!1sen!2smy!4v1782572586642!5m2!1sen!2smy"
