@@ -20,7 +20,7 @@ export default function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    
+
     const { name, phone, property, message } = formData;
 
     if (!name || !phone) {
@@ -38,7 +38,7 @@ export default function Contact() {
     }
 
     const messageTemplate = `Hi, my name is ${name}. my phone number is ${phone}. I would like to make an inquiry${targetPropertyText}.\n\nMessage: ${message || 'No additional message.'}`;
-    
+
     // Open in a new tab
     const waUrl = `https://wa.me/${AGENT_PHONE}?text=${encodeURIComponent(messageTemplate)}`;
     window.open(waUrl, '_blank');
@@ -46,7 +46,7 @@ export default function Contact() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-10">
-      
+
       {/* Navigation & Header */}
       <div>
         <Breadcrumb items={[{ label: 'Contact Us', path: '/contact' }]} />
@@ -57,7 +57,7 @@ export default function Contact() {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-        
+
         {/* Left Column: Contact details details */}
         <div className="lg:col-span-5 space-y-6">
           <div className="bg-white border border-cream-200/80 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
@@ -86,8 +86,8 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="text-xs font-semibold text-charcoal uppercase tracking-wider">Email Inquiry</h3>
-                  <a href="mailto:info@havenspace.com" className="text-sm text-charcoal-600 hover:text-terracotta-500 transition-colors font-medium">
-                    info@havenspace.com
+                  <a href="mailto:hboicenter@gmail.com" className="text-sm text-charcoal-600 hover:text-terracotta-500 transition-colors font-medium">
+                    hboicenter@gmail.com
                   </a>
                 </div>
               </div>
@@ -124,7 +124,7 @@ export default function Contact() {
 
         {/* Right Column: Contact Inquiry Form */}
         <div className="lg:col-span-7">
-          <form 
+          <form
             onSubmit={handleSubmit}
             className="bg-white border border-cream-200/80 rounded-3xl p-6 sm:p-8 shadow-sm space-y-5"
           >

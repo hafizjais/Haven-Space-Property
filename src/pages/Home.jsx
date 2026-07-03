@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-import { Search, Shield, Zap, Sparkles, Wifi, ArrowRight } from 'lucide-react';
+import { Search, Shield, Zap, Sparkles, Coins, ArrowRight } from 'lucide-react';
 import houses from '../data/houses';
 import RoomCard from '../components/RoomCard';
 import HouseCard from '../components/HouseCard';
@@ -36,35 +36,35 @@ export default function Home() {
   const trustSignals = [
     {
       icon: Shield,
-      title: 'Verified Listings',
-      desc: 'No ghost listings or fake photos. Deal directly with the property manager.',
+      title: 'Senarai Disahkan',
+      desc: 'Tiada iklan palsu atau gambar hiasan. Berurusan terus dengan pengurus hartanah.',
     },
     {
       icon: Zap,
-      title: 'Fast Support',
-      desc: 'Dedicated maintenance team resolving house repairs and issues quickly.',
+      title: 'Sokongan Pantas',
+      desc: 'Pasukan penyelenggaraan berdedikasi bersedia menyelesaikan masalah rumah dengan cepat.',
     },
     {
       icon: Sparkles,
-      title: 'Fully Furnished',
-      desc: 'Move in immediately with beds, wardrobes, study stations, and kitchen setups.',
+      title: 'Lengkap Perabot',
+      desc: 'Masuk segera dengan katil, almari pakaian, meja belajar, dan dapur disediakan.',
     },
     {
-      icon: Wifi,
-      title: 'WiFi Ready',
-      desc: 'High-speed internet configured in all houses for study and remote work.',
+      icon: Coins,
+      title: 'Deposit 1 Bulan',
+      desc: 'Kadar kemasukan mesra bajet dengan deposit serendah satu bulan sahaja.',
     },
   ];
 
   return (
     <div className="space-y-20 pb-20">
-      
+
       {/* 1. HERO SECTION */}
       <section className="relative bg-gradient-to-b from-cream-200/50 via-cream-100 to-cream-50 pt-16 pb-24 rounded-b-[2rem] border-b border-cream-200/60 overflow-hidden">
         {/* Subtle decorative background circles */}
         <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-96 h-96 rounded-full bg-sage-50/60 blur-3xl -z-10" />
         <div className="absolute top-1/3 right-1/4 w-80 h-80 rounded-full bg-terracotta-50/60 blur-3xl -z-10" />
-        
+
         <div className="max-w-4xl mx-auto px-4 text-center">
           {/* Badge */}
           <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-sage-100 text-sage-800 border border-sage-200 mb-6 animate-pulse">
@@ -200,16 +200,16 @@ export default function Home() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="relative bg-sage-800 rounded-3xl overflow-hidden shadow-2xl py-12 px-6 sm:px-12 text-center sm:text-left flex flex-col sm:flex-row sm:items-center sm:justify-between gap-8 border border-sage-700">
           <div className="absolute right-0 top-0 w-64 h-64 rounded-full bg-sage-700/30 blur-3xl -z-10" />
-          
+
           <div className="space-y-3 max-w-xl">
             <h2 className="text-2xl sm:text-3xl font-bold text-white font-serif">
               Sedia untuk Menempah Bilik Pilihan Anda?
             </h2>
             <p className="text-sm sm:text-base text-sage-200 font-light">
-              Sembang terus dengan pengurus hartanah kami di WhatsApp. Tiada yuran tempahan, tiada komplikasi.
+              Sembang terus dengan admin kami di WhatsApp. Pantas dan telus.
             </p>
           </div>
-          
+
           <div className="flex flex-col sm:flex-row items-center gap-4 flex-shrink-0">
             <a
               href="https://wa.me/601121216740"
@@ -217,7 +217,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="w-full sm:w-auto inline-flex items-center justify-center bg-terracotta-500 hover:bg-terracotta-600 text-white font-semibold text-sm px-6 py-3.5 rounded-xl shadow-md transition-colors"
             >
-              Hubungi Pengurus
+              Hubungi Kami
             </a>
             <Link
               to="/contact"

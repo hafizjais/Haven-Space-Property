@@ -77,7 +77,7 @@ export default function Footer() {
               <li className="flex items-start space-x-3">
                 <Mail className="w-4.5 h-4.5 text-terracotta-400 mt-0.5 flex-shrink-0" />
                 <a href="mailto:info@havenspace.com" className="hover:text-terracotta-400 transition-colors">
-                  info@havenspace.com
+                  hboicenter@gmail.com
                 </a>
               </li>
               <li className="flex items-start space-x-3">
