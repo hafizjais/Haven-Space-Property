@@ -30,7 +30,7 @@ export default function HouseDetail() {
   }
 
   // Pre-filled WhatsApp message URL for the entire house inquiry
-  const houseWaUrl = `https://wa.me/60138968430?text=${encodeURIComponent(`Hi, I'm interested in renting rooms at ${house.code} - ${house.name}. Are there any available spaces left?`)}`;
+  const houseWaUrl = `https://wa.me/601121216740?text=${encodeURIComponent(`Salam, saya berminat untuk menyewa bilik di ${house.code} - ${house.name}. Adakah masih ada kekosongan?`)}`;
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">

@@ -203,21 +203,21 @@ export default function Home() {
           
           <div className="space-y-3 max-w-xl">
             <h2 className="text-2xl sm:text-3xl font-bold text-white font-serif">
-              Ready to Book Your Ideal Room?
+              Sedia untuk Menempah Bilik Pilihan Anda?
             </h2>
             <p className="text-sm sm:text-base text-sage-200 font-light">
-              Chat directly with our property managers on WhatsApp. No booking fees, no complications.
+              Sembang terus dengan pengurus hartanah kami di WhatsApp. Tiada yuran tempahan, tiada komplikasi.
             </p>
           </div>
           
           <div className="flex flex-col sm:flex-row items-center gap-4 flex-shrink-0">
             <a
-              href="https://wa.me/60138968430"
+              href="https://wa.me/601121216740"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto inline-flex items-center justify-center bg-terracotta-500 hover:bg-terracotta-600 text-white font-semibold text-sm px-6 py-3.5 rounded-xl shadow-md transition-colors"
             >
-              Contact Agent
+              Hubungi Pengurus
             </a>
             <Link
               to="/contact"

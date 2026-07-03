@@ -1,7 +1,7 @@
 import React from 'react';
 import { MessageCircle } from 'lucide-react';
 
-const BUSINESS_NUMBER = "60138968430";
+const BUSINESS_NUMBER = "601121216740";
 
 /**
  * Helper to build the customized WhatsApp API URL.
@@ -9,11 +9,11 @@ const BUSINESS_NUMBER = "60138968430";
 export function getWhatsAppUrl({ roomType, houseCode, houseName, price }) {
   if (!roomType) {
     // Default fallback general inquiry message
-    const defaultMsg = "Halo, saya berminat untuk bertanya mengenai bilik/rumah sewa di Haven Space Property.";
+    const defaultMsg = "Salam, saya berminat untuk bertanya mengenai bilik/rumah sewa di Haven Space Property.";
     return `https://wa.me/${BUSINESS_NUMBER}?text=${encodeURIComponent(defaultMsg)}`;
   }
-  
-  const template = `Halo, saya berminat dengan ${roomType} di ${houseCode} - ${houseName} (RM${price}/sebulan). Adakah bilik ini masih kosong?`;
+
+  const template = `Salam, saya berminat dengan ${roomType} di ${houseCode} - ${houseName} (RM${price}/sebulan). Adakah bilik ini masih kosong?`;
   return `https://wa.me/${BUSINESS_NUMBER}?text=${encodeURIComponent(template)}`;
 }
 
@@ -23,13 +23,13 @@ export function getWhatsAppUrl({ roomType, houseCode, houseName, price }) {
  * - Floating: boolean (fixed button in corner)
  * - Room context (roomType, houseCode, houseName, price) for prefilled inquiries
  */
-export default function WhatsAppButton({ 
-  floating = false, 
-  roomType = '', 
-  houseCode = '', 
-  houseName = '', 
+export default function WhatsAppButton({
+  floating = false,
+  roomType = '',
+  houseCode = '',
+  houseName = '',
   price = 0,
-  label = 'Tanya via WhatsApp',
+  label = 'Hubungi kami di WhatsApp',
   className = ''
 }) {
   const url = getWhatsAppUrl({ roomType, houseCode, houseName, price });

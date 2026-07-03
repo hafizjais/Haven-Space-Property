@@ -9,7 +9,7 @@ export default function Footer() {
     <footer className="bg-sage-900 text-cream-50 pt-16 pb-8 border-t border-sage-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
-          
+
           {/* Column 1: Brand */}
           <div className="space-y-4">
             <Link to="/" className="flex items-center space-x-2">
@@ -18,7 +18,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-sm text-sage-200 leading-relaxed font-light">
-              Premium rental rooms in Johor Bahru. We provide comfortable, fully-furnished living spaces designed for UTM students and working professionals.
+              Affordable rental rooms in Johor Bahru. We provide comfortable, fully-furnished living spaces designed for students and working professionals.
             </p>
           </div>
 
@@ -70,8 +70,8 @@ export default function Footer() {
             <ul className="space-y-3.5 text-sm text-sage-200 font-light">
               <li className="flex items-start space-x-3">
                 <Phone className="w-4.5 h-4.5 text-terracotta-400 mt-0.5 flex-shrink-0" />
-                <a href="tel:+60138968430" className="hover:text-terracotta-400 transition-colors">
-                  +60 13-896 8430
+                <a href="tel:+601121216740" className="hover:text-terracotta-400 transition-colors">
+                  +60 11-2121 6740
                 </a>
               </li>
               <li className="flex items-start space-x-3">

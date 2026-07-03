@@ -3,7 +3,7 @@ import { Phone, Mail, Clock, MapPin, MessageSquare, ArrowRight } from 'lucide-re
 import houses from '../data/houses';
 import Breadcrumb from '../components/Breadcrumb';
 
-const AGENT_PHONE = "60138968430";
+const AGENT_PHONE = "601121216740";
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -73,8 +73,8 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="text-xs font-semibold text-charcoal uppercase tracking-wider">Phone / WhatsApp</h3>
-                  <a href="tel:+60138968430" className="text-sm text-charcoal-600 hover:text-terracotta-500 transition-colors font-medium">
-                    +60 13-896 8430
+                  <a href="tel:+601121216740" className="text-sm text-charcoal-600 hover:text-terracotta-500 transition-colors font-medium">
+                    +60 11-2121 6740
                   </a>
                 </div>
               </div>
