@@ -28,13 +28,13 @@ const houses = [
     "fullTitle": "HS 1 - Blok B2 Kangkar Pulai",
     "address": "04-01, Blok B2, Flat Jentayu, Kangkar Pulai, Johor Bahru, Johor",
     "coverImages": [
+      "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Ruang luar/a7df5718-62da-4cce-aad1-062dcc073cd8.jpg",
       "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Ruang luar/1c496123-8a05-436f-a8ca-4831054168a1.jpg",
       "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Ruang luar/7e4b90dc-3e5a-4c1d-badd-5d8a18a4e0a0.jpg",
       "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Ruang luar/7ec32d3d-be68-4ac5-8afc-1e94ca4228d1.jpg",
-      "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Ruang luar/a7df5718-62da-4cce-aad1-062dcc073cd8.jpg",
       "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Ruang luar/bfc266c1-d035-43e8-b783-f0fa735d567c.jpg"
     ],
-    "description": "Comfortable shared house in a quiet residential area in Kangkar Pulai. Perfect for UTM students or working professionals nearby, with easy access to local shops, eateries, and public transport.",
+    "description": "Rumah sewa berkongsi yang selesa di kawasan kejiranan yang tenang di Kangkar Pulai. Sangat sesuai untuk pelajar UTM atau pekerja berhampiran, dengan akses mudah ke kedai-kedai tempatan, kedai makan dan pengangkutan awam.",
     "location": {
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3988.3529902909468!2d103.58221007496616!3d1.5528949984325942!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMcKwMzMnMTAuNCJOIDEwM8KwMzUnMDUuMiJF!5e0!3m2!1sen!2smy!4v1782544133447!5m2!1sen!2smy"
     },
@@ -49,7 +49,7 @@ const houses = [
       {
         "id": "hs1-r1",
         "roomNo": "Bilik Twin",
-        "type": "Two Single Beds",
+        "type": "Dua Katil Single",
         "price": 550,
         "availability": "Available",
         "amenities": [
@@ -64,12 +64,12 @@ const houses = [
           "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Twin RM290 Rm550/b285d6e4-065f-484a-a2bb-58390afded36.jpg",
           "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Twin RM290 Rm550/d2de46f2-6626-49eb-ae9b-1fa3cec14a06.jpg"
         ],
-        "description": "Spacious master room featuring a private attached bathroom, high-speed WiFi coverage, and plenty of natural daylight."
+        "description": "Bilik master yang luas dilengkapi bilik air peribadi, liputan WiFi berkelajuan tinggi dan pencahayaan semula jadi yang baik."
       },
       {
         "id": "hs1-r2",
         "roomNo": "Bilik Biasa",
-        "type": "Single Bed",
+        "type": "Katil Single",
         "price": 390,
         "availability": "Not Available",
         "amenities": [
@@ -84,12 +84,12 @@ const houses = [
           "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Biasa RM390/a34a33f0-4bcb-48d7-aa50-7f66b063cb12.jpg",
           "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Biasa RM390/fd8db5eb-cba4-44f9-a6f3-4627a8849750.jpg"
         ],
-        "description": "Cozy medium room equipped with efficient cooling. Ideal for working professionals or senior students seeking a quiet environment."
+        "description": "Bilik sederhana yang selesa dengan pengudaraan yang baik. Sesuai untuk pekerja atau pelajar senior yang inginkan suasana tenang."
       },
       {
         "id": "hs1-r3",
         "roomNo": "Bilik Besar",
-        "type": "Single Bed",
+        "type": "Katil Single",
         "price": 450,
         "availability": "Available",
         "amenities": [
@@ -102,12 +102,12 @@ const houses = [
           "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Besar Rm450/614006a9-a79b-4380-8fe9-4c8d0741c495.jpg",
           "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Besar Rm450/f83e7765-9d05-47a1-92d9-541c70ff5457.jpg"
         ],
-        "description": "Compact and budget-friendly single room. Standard furnishings provided, perfect for minimalist living."
+        "description": "Bilik single bajet yang kompak. Kelengkapan asas disediakan, sesuai untuk mereka yang inginkan kehidupan minimalis."
       },
       {
         "id": "hs1-r4",
         "roomNo": "Bilik Kecil",
-        "type": "Single Bed",
+        "type": "Katil Single",
         "price": 350,
         "availability": "Not Available",
         "amenities": [
@@ -121,7 +121,7 @@ const houses = [
           "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Kecil RM350/2d3d204b-e3c1-4fa9-9ff4-2b847cf5ecea.jpg",
           "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Kecil RM350/6ef19df0-7243-4604-a948-f5cf7ff7a6e8.jpg"
         ],
-        "description": "Bright, fully-furnished single room with air-conditioning. Situated near the kitchen and common dining area."
+        "description": "Bilik single berhawa dingin yang cerah dan lengkap perabot. Terletak berdekatan dengan dapur dan ruang makan kongsi."
       }
     ]
   },
@@ -132,6 +132,7 @@ const houses = [
     "fullTitle": "HS 2 - Blok D Pulai Utama",
     "address": "D04-11, Jalan Pulai 84/3, Taman Pulai Utama",
     "coverImages": [
+      "/images/HS 2 - Blok D Pulai Utama/Ruang Luar/photo_2026-07-03_10-52-43.jpg",
       "/images/HS 2 - Blok D Pulai Utama/Ruang Luar/23e6ef66-96aa-4ec9-9c8f-d1b27aecbf9e.jpg",
       "/images/HS 2 - Blok D Pulai Utama/Ruang Luar/370337cd-ec6b-4dfb-90f0-848d9f5ce4cf.jpg",
       "/images/HS 2 - Blok D Pulai Utama/Ruang Luar/58baee7d-4fb6-458e-92b8-6e3cdc816ef1.jpg",
@@ -140,7 +141,7 @@ const houses = [
       "/images/HS 2 - Blok D Pulai Utama/Ruang Luar/cd5bd1e3-e62d-4d81-b987-14c5705a9fd8.jpg",
       "/images/HS 2 - Blok D Pulai Utama/Ruang Luar/d090144d-21df-46f1-bf48-7cbbc6f9caf0.jpg"
     ],
-    "description": "Centrally located apartment unit in Taman Pulai Utama, Johor Bahru. In close proximity to AEON Taman Universiti, food courts, and less than a 5-minute drive to UTM Main Campus.",
+    "description": "Unit apartmen di lokasi strategik di Taman Pulai Utama, Johor Bahru. Sangat dekat dengan AEON Taman Universiti, medan selera, dan kurang daripada 5 minit pemanduan ke Kampus Utama UTM.",
     "location": {
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3988.378147884128!2d103.6154060749661!3d1.539505998446092!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMcKwMzInMjIuMiJOIDEwM8KwMzcnMDQuNyJF!5e0!3m2!1sen!2smy!4v1782567730229!5m2!1sen!2smy"
     },
@@ -155,7 +156,7 @@ const houses = [
       {
         "id": "hs2-r1",
         "roomNo": "Bilik Master Twin",
-        "type": "Two Single Beds",
+        "type": "Dua Katil Single",
         "price": 550,
         "availability": "Occupied",
         "amenities": [
@@ -168,12 +169,12 @@ const houses = [
           "/images/HS 2 - Blok D Pulai Utama/Bilik Master Twin/053338ea-b91d-49ed-911d-8828d2bae3f0.jpg",
           "/images/HS 2 - Blok D Pulai Utama/Bilik Master Twin/6f664f00-1f32-4f30-a8a2-e3f8dc9c1f64.jpg"
         ],
-        "description": "Harga mampu milik untuk students. Bil api dan air included (+ air-conditioning)."
+        "description": "Harga mampu milik untuk pelajar. Bil utiliti air dan elektrik termasuk sekali (+ berhawa dingin)."
       },
       {
         "id": "hs2-r2",
         "roomNo": "Bilik Biasa",
-        "type": "Single Bed",
+        "type": "Katil Single",
         "price": 390,
         "availability": "Occupied",
         "amenities": [
@@ -184,12 +185,12 @@ const houses = [
         "images": [
           "/images/HS 2 - Blok D Pulai Utama/Bilik Biasa RM390/697797ca-3912-4820-8408-9e39c7ca941b.jpg"
         ],
-        "description": "Mid-sized room fully equipped with a study desk and tall closet"
+        "description": "Bilik bersaiz sederhana dilengkapi meja belajar dan almari pakaian tinggi."
       },
       {
         "id": "hs2-r3",
         "roomNo": "Bilik Kecil (Rooftop)",
-        "type": "Single Bed",
+        "type": "Katil Single",
         "price": 350,
         "availability": "Available",
         "amenities": [
@@ -208,7 +209,7 @@ const houses = [
       {
         "id": "hs2-r4",
         "roomNo": "Bilik Medium",
-        "type": "Single Bed",
+        "type": "Katil Single",
         "price": 450,
         "availability": "Reserved",
         "amenities": [
@@ -242,7 +243,7 @@ const houses = [
       "/images/HS 3 - Blok C Pulai Flora/Ruang Luar/f31fca27-b84f-4fc2-af49-db94ebe850f7.jpg",
       "/images/HS 3 - Blok C Pulai Flora/Ruang Luar/fe3f34cf-cac2-4fd2-9ec3-a94abb241544.jpg"
     ],
-    "description": "Quiet residential flat in the premium Pulai Flora housing district. Walking distance to Pulai Springs Resort and nearby shop offices offering convenience stores, clinics, and local restaurants.",
+    "description": "Flat kediaman yang tenang di kawasan perumahan premium Pulai Flora. Jarak berjalan kaki ke Pulai Springs Resort dan kawasan kedai berhampiran yang menawarkan kedai runcit, klinik serta restoran.",
     "location": {
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3988.3579567190905!2d103.61943407496615!3d1.5502609984352513!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMcKwMzMnMDAuOSJOIDEwM8KwMzcnMTkuMiJF!5e0!3m2!1sen!2smy!4v1782569739416!5m2!1sen!2smy"
     },
@@ -256,7 +257,7 @@ const houses = [
       {
         "id": "hs3-r1",
         "roomNo": "Bilik Master",
-        "type": "Single Bed",
+        "type": "Katil Single",
         "price": 650,
         "availability": "Occupied",
         "amenities": [
@@ -272,12 +273,12 @@ const houses = [
           "/images/HS 3 - Blok C Pulai Flora/Bilik Master RM650/5ab1238d-428d-421e-a519-c3c924e7c657.jpg",
           "/images/HS 3 - Blok C Pulai Flora/Bilik Master RM650/90f3664d-6c59-45d5-8406-78e573ea0529.jpg"
         ],
-        "description": "Premium master bedroom with ensuite bathroom. Features a modern working station and wardrobe setup."
+        "description": "Bilik master premium dengan bilik air dalam. Dilengkapi dengan meja kerja moden dan set almari pakaian."
       },
       {
         "id": "hs3-r2",
         "roomNo": "Bilik Besar",
-        "type": "Queen Bed",
+        "type": "Katil Queen",
         "price": 590,
         "availability": "Available",
         "amenities": [
@@ -295,7 +296,7 @@ const houses = [
       {
         "id": "hs3-r3",
         "roomNo": "Bilik Kecil",
-        "type": "Single Bed",
+        "type": "Katil Single",
         "price": 450,
         "availability": "Occupied",
         "amenities": [
@@ -313,7 +314,7 @@ const houses = [
       {
         "id": "hs3-r4",
         "roomNo": "Bilik Twin Sharing",
-        "type": "Two Single Beds",
+        "type": "Dua Katil Single",
         "price": 550,
         "availability": "Occupied",
         "amenities": [
@@ -338,6 +339,7 @@ const houses = [
     "fullTitle": "HS 4 - Blok J Pulai Utama",
     "address": "J03-03, Jalan Pulai 83/2, Taman Pulai Utama, 81300 Skudai, Johor Bahru, Johor",
     "coverImages": [
+      "/images/HS 4 - Blok J Pulai Utama/Ruang Luar/photo_2026-07-03_10-52-44.jpg",
       "/images/HS 4 - Blok J Pulai Utama/Ruang Luar/083cf71b-d2ce-495c-82ab-9c21f49e21a9.jpg",
       "/images/HS 4 - Blok J Pulai Utama/Ruang Luar/97b30a8f-4601-4baa-adf2-781995e7e3fb.jpg",
       "/images/HS 4 - Blok J Pulai Utama/Ruang Luar/9dc680f4-0a01-4094-8d6b-db17746cdb97.jpg",
@@ -345,7 +347,7 @@ const houses = [
       "/images/HS 4 - Blok J Pulai Utama/Ruang Luar/b77ae6ee-8909-4a52-b033-8acfa9b1717e.jpg",
       "/images/HS 4 - Blok J Pulai Utama/Ruang Luar/cf975ece-bb56-41f4-9467-c514f51e869a.jpg"
     ],
-    "description": "Spacious town-apartment situated in the popular Taman Pulai Utama area. Walking distance to U-Mall Shopping Centre, giant supermarkets, local dry cleaners, and UTM buses routes.",
+    "description": "Apartmen bandar yang luas terletak di kawasan popular Taman Pulai Utama. Jarak berjalan kaki ke Pusat Membeli-belah U-Mall, pasar raya, kedai dobi dan laluan bas UTM.",
     "location": {
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3988.376136027578!2d103.61562007496609!3d1.5405809984450058!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMcKwMzInMjYuMSJOIDEwM8KwMzcnMDUuNSJF!5e0!3m2!1sen!2smy!4v1782571334582!5m2!1sen!2smy"
     },
@@ -358,7 +360,7 @@ const houses = [
       {
         "id": "hs4-r1",
         "roomNo": "Bilik Sharing",
-        "type": "Two Single Beds",
+        "type": "Dua Katil Single",
         "price": 590,
         "availability": "Available",
         "amenities": [
@@ -376,7 +378,7 @@ const houses = [
       {
         "id": "hs4-r2",
         "roomNo": "Bilik Besar",
-        "type": "Queen Bed",
+        "type": "Katil Queen",
         "price": 590,
         "availability": "Occupied",
         "amenities": [
@@ -394,7 +396,7 @@ const houses = [
       {
         "id": "hs4-r3",
         "roomNo": "Bilik Kecil 1",
-        "type": "Single Room",
+        "type": "Bilik Single",
         "price": 490,
         "availability": "Occupied",
         "amenities": [
@@ -411,7 +413,7 @@ const houses = [
       {
         "id": "hs4-r4",
         "roomNo": "Bilik Kecil 2",
-        "type": "Single Room",
+        "type": "Bilik Single",
         "price": 370,
         "availability": "Occupied",
         "amenities": [
@@ -423,7 +425,7 @@ const houses = [
         "images": [
           "/images/HS 4 - Blok J Pulai Utama/Bilik Single RM450/06ce7811-6826-49f6-b996-4477f3888811.jpg"
         ],
-        "description": "Budget single room equipped with quality foam mattress, hanger stand, and general utility desk."
+        "description": "Bilik single bajet yang dilengkapi dengan tilam selesa, rak penyangkut baju dan meja serbaguna."
       }
     ]
   },
@@ -434,12 +436,13 @@ const houses = [
     "fullTitle": "HS 5 - Blok B Villa Krystal",
     "address": "Blok B-18-13, Villa Krystal, Jalan Silat Lincah, Bandar Selesa Jaya, 81300 Skudai, Johor Bahru, Johor",
     "coverImages": [
+      "/images/HS 5 - Blok B Villa Krystal/Ruang Luar/photo_2026-06-29_10-40-45.jpg",
       "/images/HS 5 - Blok B Villa Krystal/Ruang Luar/61dcb067-a7af-46bb-b1ce-3031dead9129.jpg",
       "/images/HS 5 - Blok B Villa Krystal/Ruang Luar/8c4e27c8-378d-40ff-b7d0-661ab51f174b.jpg",
       "/images/HS 5 - Blok B Villa Krystal/Ruang Luar/9761affb-d8ce-4b0e-844b-fd49c2f7c64c.jpg",
       "/images/HS 5 - Blok B Villa Krystal/Ruang Luar/bf97d73c-4f7d-4d8b-a550-91dfcb4828f0.jpg"
     ],
-    "description": "Apartment in Selesa Jaya, Johor. Residents enjoy strict 24/7 security card access, high floor breeze, an outdoor swimming pool, and direct parking options.",
+    "description": "Apartmen di Selesa Jaya, Johor. Penduduk menikmati kawalan keselamatan kad akses 24/7 yang ketat, angin di tingkat tinggi, kolam renang luaran dan kemudahan tempat letak kereta.",
     "location": {
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3988.4690143842854!2d103.63210707496606!3d1.490144998495875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMcKwMjknMjQuNSJOIDEwM8KwMzgnMDQuOSJF!5e0!3m2!1sen!2smy!4v1782572586642!5m2!1sen!2smy"
     },
@@ -457,7 +460,7 @@ const houses = [
       {
         "id": "hs5-r1",
         "roomNo": "Bilik Master",
-        "type": "Queen Bed",
+        "type": "Katil Queen",
         "price": 650,
         "availability": "Available",
         "amenities": [
@@ -476,7 +479,7 @@ const houses = [
       {
         "id": "hs5-r2",
         "roomNo": "Bilik Besar 1 (Balkoni)",
-        "type": "Queen Bed",
+        "type": "Katil Queen",
         "price": 650,
         "availability": "Reserved",
         "amenities": [
@@ -490,12 +493,12 @@ const houses = [
           "/images/HS 5 - Blok B Villa Krystal/Bilik Besar (Balkoni) RM650/04c522f6-6509-452c-9a1f-8cee2ad6df57.jpg",
           "/images/HS 5 - Blok B Villa Krystal/Bilik Besar (Balkoni) RM650/921aa7e2-6829-4bcf-abdf-8e1493ab4c71.jpg"
         ],
-        "description": "Premium medium room with large queen bed, cooling AC, and balcony."
+        "description": "Bilik sederhana premium dengan katil bersaiz queen, pendingin hawa dan balkoni."
       },
       {
         "id": "hs5-r3",
         "roomNo": "Bilik Besar 2",
-        "type": "Queen Bed",
+        "type": "Katil Queen",
         "price": 590,
         "availability": "Available",
         "amenities": [
@@ -513,7 +516,7 @@ const houses = [
       {
         "id": "hs5-r4",
         "roomNo": "Bilik Single 1",
-        "type": "Single Room",
+        "type": "Bilik Single",
         "price": 490,
         "availability": "Available",
         "amenities": [
@@ -533,7 +536,7 @@ const houses = [
       {
         "id": "hs5-r5",
         "roomNo": "Bilik Medium",
-        "type": "No picture available",
+        "type": "Tiada gambar disediakan",
         "price": 550,
         "availability": "Occupied",
         "amenities": [
@@ -556,13 +559,14 @@ const houses = [
     "fullTitle": "HS 6 - Blok C Villa Krystal",
     "address": "Blok C-16-01, Villa Krystal, Jalan Silat Lincah, Bandar Selesa Jaya, 81300 Skudai, Johor Bahru, Johor",
     "coverImages": [
+      "/images/HS 6 - Blok C Villa Krystal/Ruang Luar/photo_2026-06-29_10-40-45 (2).jpg",
       "/images/HS 6 - Blok C Villa Krystal/Ruang Luar/05a52b86-1347-4de5-9568-411738f4eb94.jpg",
       "/images/HS 6 - Blok C Villa Krystal/Ruang Luar/6723f2c7-f236-44cf-af20-72ab1be40e3a.jpg",
       "/images/HS 6 - Blok C Villa Krystal/Ruang Luar/70bdc364-5d1e-4774-8412-e5c3066b274a.jpg",
       "/images/HS 6 - Blok C Villa Krystal/Ruang Luar/b5064939-07be-4d87-b110-ebdb34defb59.jpg",
       "/images/HS 6 - Blok C Villa Krystal/Ruang Luar/dca42ddf-afde-4427-8b2e-815f14f5ea70.jpg"
     ],
-    "description": "Apartment in Selesa Jaya, Johor. Residents enjoy strict 24/7 security card access, high floor breeze, an outdoor swimming pool, and direct parking options.",
+    "description": "Apartmen di Selesa Jaya, Johor. Penduduk menikmati kawalan keselamatan kad akses 24/7 yang ketat, angin di tingkat tinggi, kolam renang luaran dan kemudahan tempat letak kereta.",
     "location": {
       "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3988.4690143842854!2d103.63210707496606!3d1.490144998495875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMcKwMjknMjQuNSJOIDEwM8KwMzgnMDQuOSJF!5e0!3m2!1sen!2smy!4v1782572586642!5m2!1sen!2smy"
     },
@@ -580,7 +584,7 @@ const houses = [
       {
         "id": "hs6-r1",
         "roomNo": "Bilik Master",
-        "type": "Queen Bed",
+        "type": "Katil Queen",
         "price": 650,
         "availability": "Available",
         "amenities": [
@@ -601,7 +605,7 @@ const houses = [
       {
         "id": "hs6-r2",
         "roomNo": "Bilik Besar 1 (Balkoni)",
-        "type": "Queen Bed",
+        "type": "Katil Queen",
         "price": 650,
         "availability": "Available",
         "amenities": [
@@ -614,12 +618,12 @@ const houses = [
         "images": [
           "/images/HS 6 - Blok C Villa Krystal/Bilik Besar (Balkoni) RM650/97931ee5-430d-470e-966e-0259153dae10.jpg"
         ],
-        "description": "Premium medium room with large queen bed, cooling AC, and balcony."
+        "description": "Bilik sederhana premium dengan katil bersaiz queen, pendingin hawa dan balkoni."
       },
       {
         "id": "hs6-r3",
         "roomNo": "Bilik Besar 2",
-        "type": "Queen Bed",
+        "type": "Katil Queen",
         "price": 590,
         "availability": "Occupied",
         "amenities": [
@@ -636,7 +640,7 @@ const houses = [
       {
         "id": "hs6-r4",
         "roomNo": "Bilik Single 1",
-        "type": "Single Room",
+        "type": "Bilik Single",
         "price": 490,
         "availability": "Available",
         "amenities": [
@@ -652,7 +656,7 @@ const houses = [
       {
         "id": "hs6-r5",
         "roomNo": "Bilik Medium",
-        "type": "No picture available",
+        "type": "Tiada gambar disediakan",
         "price": 550,
         "availability": "Occupied",
         "amenities": [
