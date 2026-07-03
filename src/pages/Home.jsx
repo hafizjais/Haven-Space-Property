@@ -62,105 +62,75 @@ export default function Home() {
 
       {/* 1. HERO SECTION */}
       <section className="relative bg-gradient-to-b from-cream-200/50 via-cream-100 to-cream-50 pt-16 pb-24 rounded-b-[2rem] border-b border-cream-200/60 overflow-hidden z-0">
-        {/* Animated background blobs with dynamic organic paths */}
-        {/* Left Blob - Sage Green */}
+        {/* Animated background blobs */}
+        {/* Left Blob */}
         <motion.div
-          className="absolute w-[450px] h-[450px] rounded-full bg-sage-300/40 blur-3xl -z-10"
+          className="absolute w-[400px] h-[400px] rounded-full bg-sage-300/40 blur-2xl -z-10"
           animate={{
-            x: [-40, 40, -20, -40],
-            y: [-30, 20, -10, -30],
-            scale: [1, 1.2, 0.9, 1],
-          }}
-          transition={{
-            duration: 18,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
-          style={{
-            left: "2%",
-            top: "10%",
-          }}
-        />
-        {/* Right Blob - Terracotta */}
-        <motion.div
-          className="absolute w-[400px] h-[400px] rounded-full bg-terracotta-200/50 blur-3xl -z-10"
-          animate={{
-            x: [40, -40, 20, 40],
-            y: [20, -30, 10, 20],
-            scale: [1, 1.1, 1.25, 1],
-          }}
-          transition={{
-            duration: 22,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
-          style={{
-            right: "2%",
-            top: "5%",
-          }}
-        />
-        {/* Center Shifting Aurora Blob */}
-        <motion.div
-          className="absolute w-[600px] h-[500px] rounded-full bg-gradient-to-tr from-cream-300/60 via-sage-200/40 to-terracotta-200/45 blur-3xl -z-10"
-          animate={{
-            x: [-30, 30, -10, -30],
+            x: [-30, 30, -30],
             y: [-20, 20, -20],
-            scale: [0.95, 1.15, 0.95],
-            rotate: [0, 180, 360],
-          }}
-          transition={{
-            duration: 25,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
-          style={{
-            left: "20%",
-            top: "8%",
-          }}
-        />
-
-        {/* Twinkling ambient warm sunlit particles */}
-        <motion.div
-          className="absolute w-3 h-3 rounded-full bg-amber-400/50 blur-xs -z-10"
-          style={{ left: "20%", top: "45%" }}
-          animate={{ opacity: [0.2, 0.9, 0.2], y: [0, -20, 0] }}
-          transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
-        />
-        <motion.div
-          className="absolute w-4 h-4 rounded-full bg-sage-400/40 blur-xs -z-10"
-          style={{ right: "25%", top: "30%" }}
-          animate={{ opacity: [0.15, 0.8, 0.15], y: [0, 25, 0] }}
-          transition={{ duration: 9, repeat: Infinity, ease: "easeInOut" }}
-        />
-
-        {/* Floating glassmorphic architectural shapes representing cozy rooms and properties */}
-        {/* Floating Glassmorphic Arch */}
-        <motion.div
-          className="absolute w-24 h-36 rounded-t-full border border-white/25 bg-white/10 backdrop-blur-xs shadow-md -z-10 hidden md:block"
-          style={{ left: "8%", top: "25%" }}
-          animate={{
-            y: [0, -20, 0],
-            rotate: [-4, 4, -4],
-          }}
-          transition={{
-            duration: 12,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
-        />
-        {/* Floating Glassmorphic Card */}
-        <motion.div
-          className="absolute w-28 h-28 rounded-3xl border border-white/25 bg-white/10 backdrop-blur-xs shadow-md -z-10 hidden md:block"
-          style={{ right: "8%", top: "30%" }}
-          animate={{
-            y: [0, 20, 0],
-            rotate: [4, -4, 4],
+            scale: [1, 1.15, 1],
           }}
           transition={{
             duration: 14,
             repeat: Infinity,
             ease: "easeInOut",
           }}
+          style={{
+            left: "5%",
+            top: "15%",
+          }}
+        />
+        {/* Right Blob */}
+        <motion.div
+          className="absolute w-[350px] h-[350px] rounded-full bg-terracotta-200/45 blur-2xl -z-10"
+          animate={{
+            x: [30, -30, 30],
+            y: [20, -20, 20],
+            scale: [1, 1.15, 1],
+          }}
+          transition={{
+            duration: 16,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+          style={{
+            right: "5%",
+            top: "10%",
+          }}
+        />
+        {/* Large Centered Shifting Blob */}
+        <motion.div
+          className="absolute w-[500px] h-[500px] rounded-full bg-gradient-to-tr from-cream-300/45 via-sage-200/35 to-terracotta-200/35 blur-3xl -z-10"
+          animate={{
+            x: [-40, 40, -40],
+            y: [-30, 30, -30],
+            scale: [0.9, 1.1, 0.9],
+            rotate: [0, 180, 360],
+          }}
+          transition={{
+            duration: 20,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+          style={{
+            left: "25%",
+            top: "10%",
+          }}
+        />
+
+        {/* Floating subtle wireframe shapes for refined modern look */}
+        <motion.div
+          className="absolute w-12 h-12 rounded-full border-2 border-sage-300/70 -z-10 hidden sm:block"
+          style={{ left: "10%", top: "35%" }}
+          animate={{ y: [0, -15, 0], rotate: 360 }}
+          transition={{ duration: 10, repeat: Infinity, ease: "linear" }}
+        />
+        <motion.div
+          className="absolute w-8 h-8 border-2 border-terracotta-300/60 rounded-lg -z-10 hidden sm:block"
+          style={{ right: "12%", top: "25%" }}
+          animate={{ y: [0, 12, 0], rotate: -360 }}
+          transition={{ duration: 12, repeat: Infinity, ease: "linear" }}
         />
 
         <div className="max-w-4xl mx-auto px-4 text-center">
