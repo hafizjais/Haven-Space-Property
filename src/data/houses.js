@@ -48,17 +48,15 @@ const houses = [
     "rooms": [
       {
         "id": "hs1-r1",
-        "roomNo": "Bilik Twin",
+        "roomNo": "Bilik Twin Sharing",
         "type": "Dua Katil Single",
         "price": 550,
-        "availability": "Available",
+        "availability": "Not Available",
         "amenities": [
           "Air-Conditioning",
-          "Attached Bathroom",
           "Wardrobe",
           "Window",
-          "Queen Bed",
-          "Study Desk & Chair"
+          "Two Single Bed"
         ],
         "images": [
           "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Twin RM290 Rm550/d2de46f2-6626-49eb-ae9b-1fa3cec14a06.jpg",
@@ -91,7 +89,7 @@ const houses = [
         "roomNo": "Bilik Besar",
         "type": "Katil Single",
         "price": 450,
-        "availability": "Available",
+        "availability": "Not Available",
         "amenities": [
           "Fan",
           "Shared Bathroom",
@@ -359,7 +357,7 @@ const houses = [
     "rooms": [
       {
         "id": "hs4-r1",
-        "roomNo": "Bilik Sharing",
+        "roomNo": "Bilik Twin Sharing",
         "type": "Dua Katil Single",
         "price": 590,
         "availability": "Available",
