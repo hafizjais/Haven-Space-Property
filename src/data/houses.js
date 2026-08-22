@@ -668,6 +668,133 @@ const houses = [
         "description": "Bilik saiz medium dengan harga bajet untuk seorang"
       }
     ]
+  },
+  {
+    "id": "hs7",
+    "code": "HS 7",
+    "name": "Landed Plentong",
+    "fullTitle": "HS 7 - Landed Plentong",
+    "address": "112, Jalan Cempaka, Taman Plentong Baru, 81750 Masai, Johor",
+    "coverImages": [
+      "/images/HS 7 - Landed Plentong/Bilik Besar Bawah RM650/PHOTO-2026-08-17-10-44-13 (1).jpg",
+      "/images/HS 7 - Landed Plentong/Bilik Besar Bawah RM650/PHOTO-2026-08-17-10-44-13.jpg",
+      "/images/HS 7 - Landed Plentong/Bilik Besar Atas RM650/PHOTO-2026-08-17-15-11-54 (1).jpg",
+      "/images/HS 7 - Landed Plentong/Bilik Besar Atas RM650/PHOTO-2026-08-17-15-11-54.jpg",
+      "/images/HS 7 - Landed Plentong/Bilik Tengah Atas RM590/PHOTO-2026-08-17-15-12-10 (1).jpg",
+      "/images/HS 7 - Landed Plentong/Bilik Kecil Atas RM490/PHOTO-2026-08-17-15-12-21.jpg"
+    ],
+    "description": "Rumah Landed di Plentong dengan total 5 bilik yang berkonsepkan modern minimalist.",
+    "location": {
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3988.4690143842854!2d103.63210707496606!3d1.490144998495875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMcKwMjknMjQuNSJOIDEwM8KwMzgnMDQuOSJF!5e0!3m2!1sen!2smy!4v1782572586642!5m2!1sen!2smy"
+    },
+    "facilities": [
+      "Washing machine",
+      "Sharing toilet & shower room",
+      "Wi-Fi",
+      "Kitchen",
+      "Refrigerator"
+    ],
+    "rooms": [
+      {
+        "id": "hs7-r1",
+        "roomNo": "Bilik Besar Bawah",
+        "type": "Katil Queen",
+        "price": 650,
+        "availability": "Available",
+        "amenities": [
+          "WiFi",
+          "Wall fan",
+          "Queen Bed",
+          "Window",
+          "Wardrobe",
+          "Study desk and chair"
+        ],
+        "images": [
+          "/images/HS 7 - Landed Plentong/Bilik Besar Bawah RM650/PHOTO-2026-08-17-10-44-13 (1).jpg",
+          "/images/HS 7 - Landed Plentong/Bilik Besar Bawah RM650/PHOTO-2026-08-17-10-44-13.jpg"
+        ],
+        "description": "Bilik yang luas dan selesa di tingkat bawah serta mempunyai wifi."
+      },
+      {
+        "id": "hs7-r2",
+        "roomNo": "Bilik Kecil Bawah",
+        "type": "Katil Single",
+        "price": 550,
+        "availability": "Available",
+        "amenities": [
+          "WiFi",
+          "Wall fan",
+          "Single Bed",
+          "Window",
+          "Wardrobe",
+          "Study desk and chair"
+        ],
+        "images": [
+          "/images/HS 7 - Landed Plentong/Bilik Kecil Bawah RM550/PHOTO-2026-08-17-15-11-39 (1).jpg",
+          "/images/HS 7 - Landed Plentong/Bilik Kecil Bawah RM550/PHOTO-2026-08-17-15-11-39.jpg"
+        ],
+        "description": "Bilik katil single di tingkat bawah berdekatan dengan dapur dan tandas."
+      },
+      {
+        "id": "hs7-r3",
+        "roomNo": "Bilik Besar Atas",
+        "type": "Katil Queen",
+        "price": 650,
+        "availability": "Available",
+        "amenities": [
+          "WiFi",
+          "Wall fan",
+          "Queen Bed",
+          "Window",
+          "Wardrobe",
+          "Study desk and chair"
+        ],
+        "images": [
+          "/images/HS 7 - Landed Plentong/Bilik Besar Atas RM650/PHOTO-2026-08-17-15-11-54 (1).jpg",
+          "/images/HS 7 - Landed Plentong/Bilik Besar Atas RM650/PHOTO-2026-08-17-15-11-54.jpg"
+        ],
+        "description": "Bilik di tingkat atas yang sangat luas dan selesa sesuai untuk 2 orang. Bilik yang lengkap dengan meja, wardrobe dan tilam baru."
+      },
+      {
+        "id": "hs7-r4",
+        "roomNo": "Bilik Tengah Atas",
+        "type": "Katil Queen",
+        "price": 590,
+        "availability": "Available",
+        "amenities": [
+          "WiFi",
+          "Wall fan",
+          "Queen Bed",
+          "Window",
+          "Wardrobe",
+          "Study desk and chair"
+        ],
+        "images": [
+          "/images/HS 7 - Landed Plentong/Bilik Tengah Atas RM590/PHOTO-2026-08-17-15-12-10 (1).jpg",
+          "/images/HS 7 - Landed Plentong/Bilik Tengah Atas RM590/PHOTO-2026-08-17-15-12-10.jpg"
+        ],
+        "description": "Bilik katil queen yang luas dan selesa berkonsepkan modern minimalist dan mempunyai wifi"
+      },
+      {
+        "id": "hs7-r5",
+        "roomNo": "Bilik Kecil Atas",
+        "type": "Katil Single",
+        "price": 450,
+        "availability": "Available",
+        "amenities": [
+          "WiFi",
+          "Wall fan",
+          "Single Bed",
+          "Window",
+          "Wardrobe",
+          "Study desk and chair"
+        ],
+        "images": [
+          "/images/HS 7 - Landed Plentong/Bilik Kecil Atas RM490/PHOTO-2026-08-17-15-12-21.jpg"
+        ],
+        "description": "Bilik saiz kecil dengan harga bajet untuk seorang"
+      }
+    ]
   }
 ];
 
