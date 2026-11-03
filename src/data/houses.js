@@ -709,12 +709,15 @@ const houses = [
     "fullTitle": "HS 7 - Landed Plentong",
     "address": "112, Jalan Cempaka, Taman Plentong Baru, 81750 Masai, Johor",
     "coverImages": [
-      "/images/HS 7 - Landed Plentong/Bilik Besar Bawah RM650/PHOTO-2026-08-17-10-44-13 (1).jpg",
-      "/images/HS 7 - Landed Plentong/Bilik Besar Bawah RM650/PHOTO-2026-08-17-10-44-13.jpg",
-      "/images/HS 7 - Landed Plentong/Bilik Besar Atas RM650/PHOTO-2026-08-17-15-11-54 (1).jpg",
-      "/images/HS 7 - Landed Plentong/Bilik Besar Atas RM650/PHOTO-2026-08-17-15-11-54.jpg",
-      "/images/HS 7 - Landed Plentong/Bilik Tengah Atas RM590/PHOTO-2026-08-17-15-12-10 (1).jpg",
-      "/images/HS 7 - Landed Plentong/Bilik Kecil Atas RM490/PHOTO-2026-08-17-15-12-21.jpg"
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.00.jpeg",
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.01 (1).jpeg",
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.01.jpeg",
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.02 (1).jpeg",
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.02 (2).jpeg",
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.02.jpeg",
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.03 (1).jpeg",
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.03.jpeg",
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.04.jpeg"
     ],
     "description": "Rumah Landed di Plentong dengan total 5 bilik yang berkonsepkan modern minimalist.",
     "location": {
@@ -828,7 +831,17 @@ const houses = [
         "description": "Bilik saiz kecil dengan harga bajet untuk seorang"
       }
     ],
-    "facilityImages": []
+    "facilityImages": [
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.00.jpeg",
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.01 (1).jpeg",
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.01.jpeg",
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.02 (1).jpeg",
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.02 (2).jpeg",
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.02.jpeg",
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.03 (1).jpeg",
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.03.jpeg",
+      "/images/HS 7 - Landed Plentong/Ruang Luar/WhatsApp Image 2026-09-27 at 23.57.04.jpeg"
+    ]
   }
 ];
 
