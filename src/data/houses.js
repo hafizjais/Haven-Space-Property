@@ -62,7 +62,8 @@ const houses = [
           "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Twin RM290 Rm550/d2de46f2-6626-49eb-ae9b-1fa3cec14a06.jpg",
           "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Bilik Twin RM290 Rm550/b285d6e4-065f-484a-a2bb-58390afded36.jpg"
         ],
-        "description": "Bilik master yang luas dilengkapi bilik air peribadi, liputan WiFi berkelajuan tinggi dan pencahayaan semula jadi yang baik."
+        "description": "Bilik master yang luas dilengkapi bilik air peribadi, liputan WiFi berkelajuan tinggi dan pencahayaan semula jadi yang baik.",
+        "pricePerPerson": 290
       },
       {
         "id": "hs1-r2",
@@ -121,6 +122,13 @@ const houses = [
         ],
         "description": "Bilik single berhawa dingin yang cerah dan lengkap perabot. Terletak berdekatan dengan dapur dan ruang makan kongsi."
       }
+    ],
+    "facilityImages": [
+      "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Ruang luar/1c496123-8a05-436f-a8ca-4831054168a1.jpg",
+      "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Ruang luar/7e4b90dc-3e5a-4c1d-badd-5d8a18a4e0a0.jpg",
+      "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Ruang luar/7ec32d3d-be68-4ac5-8afc-1e94ca4228d1.jpg",
+      "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Ruang luar/a7df5718-62da-4cce-aad1-062dcc073cd8.jpg",
+      "/images/HS 1 - Jentayu Blok B2 Kangkar Pulai/Ruang luar/bfc266c1-d035-43e8-b783-f0fa735d567c.jpg"
     ]
   },
   {
@@ -155,7 +163,7 @@ const houses = [
         "id": "hs2-r1",
         "roomNo": "Bilik Master Twin",
         "type": "Dua Katil Single",
-        "price": 550,
+        "price": 500,
         "availability": "Not Available",
         "amenities": [
           "Air-Conditioning",
@@ -167,7 +175,8 @@ const houses = [
           "/images/HS 2 - Blok D Pulai Utama/Bilik Master Twin/053338ea-b91d-49ed-911d-8828d2bae3f0.jpg",
           "/images/HS 2 - Blok D Pulai Utama/Bilik Master Twin/6f664f00-1f32-4f30-a8a2-e3f8dc9c1f64.jpg"
         ],
-        "description": "Harga mampu milik untuk pelajar. Bil utiliti air dan elektrik termasuk sekali (+ berhawa dingin)."
+        "description": "Harga mampu milik untuk pelajar. Bil utiliti air dan elektrik termasuk sekali (+ berhawa dingin).",
+        "pricePerPerson": 290
       },
       {
         "id": "hs2-r2",
@@ -224,6 +233,16 @@ const houses = [
         ],
         "description": "Bilik saiz medium yang selesa dan mepunyai air-conditioning dan kipas angin membantu pengudaraan dengan baik."
       }
+    ],
+    "facilityImages": [
+      "/images/HS 2 - Blok D Pulai Utama/Ruang Luar/23e6ef66-96aa-4ec9-9c8f-d1b27aecbf9e.jpg",
+      "/images/HS 2 - Blok D Pulai Utama/Ruang Luar/370337cd-ec6b-4dfb-90f0-848d9f5ce4cf.jpg",
+      "/images/HS 2 - Blok D Pulai Utama/Ruang Luar/58baee7d-4fb6-458e-92b8-6e3cdc816ef1.jpg",
+      "/images/HS 2 - Blok D Pulai Utama/Ruang Luar/9fd9321c-60ed-4bc7-8bd5-08951a979562.jpg",
+      "/images/HS 2 - Blok D Pulai Utama/Ruang Luar/a0f11720-90b8-470b-8aef-f2ea4bf08fe0.jpg",
+      "/images/HS 2 - Blok D Pulai Utama/Ruang Luar/cd5bd1e3-e62d-4d81-b987-14c5705a9fd8.jpg",
+      "/images/HS 2 - Blok D Pulai Utama/Ruang Luar/d090144d-21df-46f1-bf48-7cbbc6f9caf0.jpg",
+      "/images/HS 2 - Blok D Pulai Utama/Ruang Luar/photo_2026-07-03_10-52-43.jpg"
     ]
   },
   {
@@ -313,7 +332,7 @@ const houses = [
         "id": "hs3-r4",
         "roomNo": "Bilik Twin Sharing",
         "type": "Dua Katil Single",
-        "price": 550,
+        "price": 650,
         "availability": "Not Available",
         "amenities": [
           "Air-conditioning",
@@ -326,8 +345,18 @@ const houses = [
           "/images/HS 3 - Blok C Pulai Flora/Bilik Twin Sharing RM350 650/49e4d6f1-54c2-45a5-9847-b3bf13cb8ed8.jpg",
           "/images/HS 3 - Blok C Pulai Flora/Bilik Twin Sharing RM350 650/f20089c7-0a4e-4ac9-b5ef-13e73d3d0590.jpg"
         ],
-        "description": "Bilik harga berpatutan sesuai untuk 2 pax. Harga untuk seorang RM 350 jika ambil whole room."
+        "description": "Bilik harga berpatutan sesuai untuk 2 pax. Harga untuk seorang RM 350 jika ambil whole room.",
+        "pricePerPerson": 350
       }
+    ],
+    "facilityImages": [
+      "/images/HS 3 - Blok C Pulai Flora/Ruang Luar/055136a0-62ac-4553-aaf3-87ef92cbefe8.jpg",
+      "/images/HS 3 - Blok C Pulai Flora/Ruang Luar/134ec825-3ef7-4189-a7a2-0f421bfca6b0.jpg",
+      "/images/HS 3 - Blok C Pulai Flora/Ruang Luar/1a2477e3-2c06-4491-bb20-2d93df750401.jpg",
+      "/images/HS 3 - Blok C Pulai Flora/Ruang Luar/26e63597-bc61-46f8-8120-6773be626543.jpg",
+      "/images/HS 3 - Blok C Pulai Flora/Ruang Luar/d1ad9a8e-fef2-457e-ac95-d75ce5f741be.jpg",
+      "/images/HS 3 - Blok C Pulai Flora/Ruang Luar/f31fca27-b84f-4fc2-af49-db94ebe850f7.jpg",
+      "/images/HS 3 - Blok C Pulai Flora/Ruang Luar/fe3f34cf-cac2-4fd2-9ec3-a94abb241544.jpg"
     ]
   },
   {
@@ -359,7 +388,7 @@ const houses = [
         "id": "hs4-r1",
         "roomNo": "Bilik Twin Sharing",
         "type": "Dua Katil Single",
-        "price": 590,
+        "price": 550,
         "availability": "Available",
         "amenities": [
           "Ceiling Fan",
@@ -371,7 +400,8 @@ const houses = [
           "/images/HS 4 - Blok J Pulai Utama/Bilik Twin Sharing RM290 550/957a622f-2f5d-494e-b4c5-6c87df08460a.jpg",
           "/images/HS 4 - Blok J Pulai Utama/Bilik Twin Sharing RM290 550/c85ddeea-9089-4de7-bfd3-3b50d60dedac.jpg"
         ],
-        "description": "Bilik katil single untuk 2 orang dan ruang yang selesa beserta wardrobe untuk setiap sorang."
+        "description": "Bilik katil single untuk 2 orang dan ruang yang selesa beserta wardrobe untuk setiap sorang.",
+        "pricePerPerson": 290
       },
       {
         "id": "hs4-r2",
@@ -412,7 +442,7 @@ const houses = [
         "id": "hs4-r4",
         "roomNo": "Bilik Kecil 2",
         "type": "Bilik Single",
-        "price": 370,
+        "price": 450,
         "availability": "Not Available",
         "amenities": [
           "Portable Fan",
@@ -425,6 +455,15 @@ const houses = [
         ],
         "description": "Bilik single bajet yang dilengkapi dengan tilam selesa, rak penyangkut baju dan meja serbaguna."
       }
+    ],
+    "facilityImages": [
+      "/images/HS 4 - Blok J Pulai Utama/Ruang Luar/083cf71b-d2ce-495c-82ab-9c21f49e21a9.jpg",
+      "/images/HS 4 - Blok J Pulai Utama/Ruang Luar/97b30a8f-4601-4baa-adf2-781995e7e3fb.jpg",
+      "/images/HS 4 - Blok J Pulai Utama/Ruang Luar/9dc680f4-0a01-4094-8d6b-db17746cdb97.jpg",
+      "/images/HS 4 - Blok J Pulai Utama/Ruang Luar/b2803f5c-c109-4360-b155-e108aaa6c6cf.jpg",
+      "/images/HS 4 - Blok J Pulai Utama/Ruang Luar/b77ae6ee-8909-4a52-b033-8acfa9b1717e.jpg",
+      "/images/HS 4 - Blok J Pulai Utama/Ruang Luar/cf975ece-bb56-41f4-9467-c514f51e869a.jpg",
+      "/images/HS 4 - Blok J Pulai Utama/Ruang Luar/photo_2026-07-03_10-52-44.jpg"
     ]
   },
   {
@@ -522,31 +561,17 @@ const houses = [
           "Clothing Rack Wall Mounted"
         ],
         "images": [
-          "/images/HS 5 - Blok B Villa Krystal/Bilik Single RM490/76a76a99-4035-4f57-8d11-21e8f3850a20.jpg",
-          "/images/HS 5 - Blok B Villa Krystal/Bilik Single RM490/Ruang Luar/Copy of 61dcb067-a7af-46bb-b1ce-3031dead9129.jpg",
-          "/images/HS 5 - Blok B Villa Krystal/Bilik Single RM490/Ruang Luar/Copy of 8c4e27c8-378d-40ff-b7d0-661ab51f174b.jpg",
-          "/images/HS 5 - Blok B Villa Krystal/Bilik Single RM490/Ruang Luar/Copy of 9761affb-d8ce-4b0e-844b-fd49c2f7c64c.jpg",
-          "/images/HS 5 - Blok B Villa Krystal/Bilik Single RM490/Ruang Luar/Copy of bf97d73c-4f7d-4d8b-a550-91dfcb4828f0.jpg"
+          "/images/HS 5 - Blok B Villa Krystal/Bilik Single RM490/76a76a99-4035-4f57-8d11-21e8f3850a20.jpg"
         ],
         "description": "Bilik kecil cozy dengan harga bajet untuk seorang"
-      },
-      {
-        "id": "hs5-r5",
-        "roomNo": "Bilik Medium",
-        "type": "Tiada gambar disediakan",
-        "price": 550,
-        "availability": "Not Available",
-        "amenities": [
-          "Ceiling Fan",
-          "Wardrobe",
-          "Window",
-          "Single Bed"
-        ],
-        "images": [
-          null
-        ],
-        "description": "Bilik saiz medium dengan harga bajet untuk seorang"
       }
+    ],
+    "facilityImages": [
+      "/images/HS 5 - Blok B Villa Krystal/Ruang Luar/61dcb067-a7af-46bb-b1ce-3031dead9129.jpg",
+      "/images/HS 5 - Blok B Villa Krystal/Ruang Luar/8c4e27c8-378d-40ff-b7d0-661ab51f174b.jpg",
+      "/images/HS 5 - Blok B Villa Krystal/Ruang Luar/9761affb-d8ce-4b0e-844b-fd49c2f7c64c.jpg",
+      "/images/HS 5 - Blok B Villa Krystal/Ruang Luar/bf97d73c-4f7d-4d8b-a550-91dfcb4828f0.jpg",
+      "/images/HS 5 - Blok B Villa Krystal/Ruang Luar/photo_2026-06-29_10-40-45.jpg"
     ]
   },
   {
@@ -653,7 +678,7 @@ const houses = [
       {
         "id": "hs6-r5",
         "roomNo": "Bilik Medium",
-        "type": "Tiada gambar disediakan",
+        "type": "Katil Single",
         "price": 550,
         "availability": "Not Available",
         "amenities": [
@@ -663,10 +688,18 @@ const houses = [
           "Single Bed"
         ],
         "images": [
-          null
+          "/images/HS 6 - Blok C Villa Krystal/Bilik Medium RM550/WhatsApp Image 2026-10-12 at 5.37.39 PM.jpeg"
         ],
         "description": "Bilik saiz medium dengan harga bajet untuk seorang"
       }
+    ],
+    "facilityImages": [
+      "/images/HS 6 - Blok C Villa Krystal/Ruang Luar/05a52b86-1347-4de5-9568-411738f4eb94.jpg",
+      "/images/HS 6 - Blok C Villa Krystal/Ruang Luar/6723f2c7-f236-44cf-af20-72ab1be40e3a.jpg",
+      "/images/HS 6 - Blok C Villa Krystal/Ruang Luar/70bdc364-5d1e-4774-8412-e5c3066b274a.jpg",
+      "/images/HS 6 - Blok C Villa Krystal/Ruang Luar/b5064939-07be-4d87-b110-ebdb34defb59.jpg",
+      "/images/HS 6 - Blok C Villa Krystal/Ruang Luar/dca42ddf-afde-4427-8b2e-815f14f5ea70.jpg",
+      "/images/HS 6 - Blok C Villa Krystal/Ruang Luar/photo_2026-06-29_10-40-45 (2).jpg"
     ]
   },
   {
@@ -779,7 +812,7 @@ const houses = [
         "id": "hs7-r5",
         "roomNo": "Bilik Kecil Atas",
         "type": "Katil Single",
-        "price": 450,
+        "price": 490,
         "availability": "Available",
         "amenities": [
           "WiFi",
@@ -794,7 +827,8 @@ const houses = [
         ],
         "description": "Bilik saiz kecil dengan harga bajet untuk seorang"
       }
-    ]
+    ],
+    "facilityImages": []
   }
 ];
 

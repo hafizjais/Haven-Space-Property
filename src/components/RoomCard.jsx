@@ -50,6 +50,9 @@ export default function RoomCard({ room, houseCode, houseName }) {
         {/* Price Tag Overlay */}
         <div className="absolute bottom-3 right-3 bg-sage-500 text-white font-medium text-sm px-3 py-1.5 rounded-lg shadow-md">
           RM {room.price}/mo
+          {room.pricePerPerson && (
+            <span className="block text-[10px] font-normal opacity-90 leading-tight">RM {room.pricePerPerson}/person</span>
+          )}
         </div>
         {images.length > 1 && (
           <>

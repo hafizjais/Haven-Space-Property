@@ -86,6 +86,19 @@ export default function RoomDetail() {
         {/* Left Column: Image Gallery */}
         <div className="lg:col-span-7 space-y-4">
           <ImageGallery images={room.images} title={`${house.code} - ${room.roomNo} (${room.type})`} />
+
+          {/* Shared home facilities (Ruang Luar) for this house */}
+          {house.facilityImages && house.facilityImages.length > 0 && (
+            <div className="space-y-3 pt-4 border-t border-cream-200/80">
+              <div>
+                <h2 className="text-lg font-bold text-charcoal font-serif">Home Facilities (Ruang Luar)</h2>
+                <p className="text-xs text-charcoal-500 font-light mt-0.5">
+                  Shared areas at {house.code} — kitchen, living room and more — included with this room.
+                </p>
+              </div>
+              <ImageGallery images={house.facilityImages} title={`${house.code} - Home Facilities`} />
+            </div>
+          )}
         </div>
 
         {/* Right Column: Room Config & Booking details */}
@@ -109,8 +122,13 @@ export default function RoomDetail() {
 
             <div className="flex items-baseline space-x-1">
               <span className="text-3xl font-extrabold text-sage-600">RM {room.price}</span>
-              <span className="text-xs text-charcoal-400">/ month</span>
+              <span className="text-xs text-charcoal-400">/ month{room.pricePerPerson ? ' (whole room)' : ''}</span>
             </div>
+            {room.pricePerPerson && (
+              <p className="text-xs text-charcoal-500">
+                or <span className="font-semibold text-sage-600">RM {room.pricePerPerson}</span> / month per person (sharing)
+              </p>
+            )}
           </div>
 
 
