@@ -51,15 +51,15 @@ export default function Footer() {
               </li>
               <li className="flex items-center space-x-2">
                 <MapPin className="w-3.5 h-3.5 text-terracotta-400 flex-shrink-0" />
-                <span>Pulai Utama (HS 2, HS 4)</span>
+                <span>Pulai Utama (HS 3)</span>
               </li>
               <li className="flex items-center space-x-2">
                 <MapPin className="w-3.5 h-3.5 text-terracotta-400 flex-shrink-0" />
-                <span>Pulai Flora (HS 3)</span>
+                <span>Pulai Flora (HS 2)</span>
               </li>
               <li className="flex items-center space-x-2">
                 <MapPin className="w-3.5 h-3.5 text-terracotta-400 flex-shrink-0" />
-                <span>Villa Krystal (HS 5, HS 6)</span>
+                <span>Villa Krystal (HS 4, HS 5)</span>
               </li>
             </ul>
           </div>
