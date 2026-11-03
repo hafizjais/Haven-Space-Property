@@ -13,7 +13,7 @@ export default function Footer() {
           {/* Column 1: Brand */}
           <div className="space-y-4">
             <Link to="/" className="flex items-center space-x-2">
-              <span className="font-serif text-2xl font-bold tracking-tight text-cream-50">
+              <span className="font-display text-2xl font-bold tracking-tight text-cream-50">
                 Haven<span className="font-sans font-light text-terracotta-400">Space</span>
               </span>
             </Link>

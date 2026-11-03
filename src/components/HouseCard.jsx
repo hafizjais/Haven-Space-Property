@@ -31,7 +31,7 @@ export default function HouseCard({ house }) {
       <div className="p-6 flex-grow flex flex-col justify-between">
         <div>
           {/* Title */}
-          <h3 className="text-xl font-bold text-charcoal mb-2 font-serif group-hover:text-terracotta-500 transition-colors">
+          <h3 className="text-xl font-bold text-charcoal mb-2 font-display group-hover:text-terracotta-500 transition-colors">
             {house.fullTitle}
           </h3>
 

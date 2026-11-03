@@ -50,7 +50,7 @@ export default function Contact() {
       {/* Navigation & Header */}
       <div>
         <Breadcrumb items={[{ label: 'Contact Us', path: '/contact' }]} />
-        <h1 className="text-3xl font-extrabold text-charcoal font-serif mt-2">Get in Touch</h1>
+        <h1 className="text-3xl font-extrabold text-charcoal font-display mt-2">Get in Touch</h1>
         <p className="text-sm text-charcoal-500 font-light mt-1">
           Have questions about our rental rooms? Fill out the form or chat with us.
         </p>
@@ -61,7 +61,7 @@ export default function Contact() {
         {/* Left Column: Contact details details */}
         <div className="lg:col-span-5 space-y-6">
           <div className="bg-white border border-cream-200/80 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
-            <h2 className="text-lg font-bold text-charcoal font-serif border-b border-cream-200/60 pb-3">
+            <h2 className="text-lg font-bold text-charcoal font-display border-b border-cream-200/60 pb-3">
               Direct Contact Details
             </h2>
 
@@ -128,7 +128,7 @@ export default function Contact() {
             onSubmit={handleSubmit}
             className="bg-white border border-cream-200/80 rounded-3xl p-6 sm:p-8 shadow-sm space-y-5"
           >
-            <h2 className="text-lg font-bold text-charcoal font-serif border-b border-cream-200/60 pb-3 flex items-center space-x-2">
+            <h2 className="text-lg font-bold text-charcoal font-display border-b border-cream-200/60 pb-3 flex items-center space-x-2">
               <MessageSquare className="w-5 h-5 text-terracotta-500" />
               <span>Property Inquiry Form</span>
             </h2>

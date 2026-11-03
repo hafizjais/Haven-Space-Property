@@ -48,7 +48,7 @@ export default function Navbar() {
               LOGO REPLACEMENT COMMENT:
               Replace this text-based logo with an <img src="/logo.svg" /> tag once the logo file is ready.
             */}
-            <span className="font-serif text-2xl font-bold tracking-tight text-sage-600 transition-colors group-hover:text-terracotta-500">
+            <span className="font-display text-2xl font-bold tracking-tight text-sage-600 transition-colors group-hover:text-terracotta-500">
               Haven<span className="font-sans font-light text-terracotta-500 group-hover:text-sage-500">Space</span>
             </span>
           </Link>

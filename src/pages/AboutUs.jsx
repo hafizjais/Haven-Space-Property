@@ -32,7 +32,7 @@ export default function AboutUs() {
       {/* Navigation & Title */}
       <div>
         <Breadcrumb items={[{ label: 'About Us', path: '/about' }]} />
-        <h1 className="text-3xl font-extrabold text-charcoal font-serif mt-2">About Haven Space</h1>
+        <h1 className="text-3xl font-extrabold text-charcoal font-display mt-2">About Haven Space</h1>
         <p className="text-sm text-charcoal-500 font-light mt-1">
           Providing comfortable, secure, and hassle-free co-living rooms in Johor Bahru.
         </p>
@@ -41,7 +41,7 @@ export default function AboutUs() {
       {/* Intro section */}
       <section className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
         <div className="space-y-4">
-          <h2 className="text-xl sm:text-2xl font-bold text-charcoal font-serif">
+          <h2 className="text-xl sm:text-2xl font-bold text-charcoal font-display">
             Our Vision: Cozy Homes, Happy Communities
           </h2>
           <p className="text-xs sm:text-sm text-charcoal-600 font-light leading-relaxed">
@@ -73,7 +73,7 @@ export default function AboutUs() {
       {/* Core Values grid */}
       <section className="bg-sage-50/50 rounded-3xl p-8 sm:p-10 border border-sage-100/50 space-y-8">
         <div className="text-center max-w-lg mx-auto">
-          <h2 className="text-xl sm:text-2xl font-bold text-charcoal font-serif">What Sets Us Apart</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-charcoal font-display">What Sets Us Apart</h2>
           <p className="text-xs text-charcoal-400 font-light mt-1.5">
             We design renting around the tenant's daily comfort and peace of mind.
           </p>
@@ -99,7 +99,7 @@ export default function AboutUs() {
 
       {/* Service locations summary */}
       <section className="space-y-4">
-        <h2 className="text-xl font-bold text-charcoal font-serif text-center">Locations We Serve</h2>
+        <h2 className="text-xl font-bold text-charcoal font-display text-center">Locations We Serve</h2>
         <div className="flex flex-wrap justify-center gap-2">
           {['Kangkar Pulai', 'Taman Universiti', 'Skudai', 'Pulai Flora', 'Pulai Utama', 'Bandar Selesa Jaya'].map((loc) => (
             <span 

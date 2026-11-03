@@ -3,6 +3,20 @@
 @tailwind utilities;
 
 @layer base {
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-terracotta-500;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
   body {
     @apply bg-cream-100 text-charcoal font-sans antialiased selection:bg-terracotta-200 selection:text-charcoal;
   }

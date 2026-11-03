@@ -1,25 +1,31 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-import { Search, Shield, Zap, Sparkles, Coins, ArrowRight } from 'lucide-react';
-import { motion } from 'framer-motion';
+import { Search, ShieldCheck, Wrench, Armchair, Wallet, ArrowRight, MessageCircle } from 'lucide-react';
+import { motion, useReducedMotion } from 'framer-motion';
 import houses from '../data/houses';
 import RoomCard from '../components/RoomCard';
 import HouseCard from '../components/HouseCard';
 
+// Area shortcuts feed the existing room search (matches house names).
+const AREAS = ['Kangkar Pulai', 'Pulai Utama', 'Pulai Flora', 'Villa Krystal', 'Plentong'];
+
+const TRUST = [
+  { icon: ShieldCheck, title: 'Real listings', desc: 'Every photo is of the actual room. You deal with us directly, with no agent fees.' },
+  { icon: Wrench, title: 'Repairs handled', desc: 'Report a fault on WhatsApp and our team arranges the fix.' },
+  { icon: Armchair, title: 'Furnished', desc: 'Bed, wardrobe and study space are ready when you arrive.' },
+  { icon: Wallet, title: 'One-month deposit', desc: 'Move in with a deposit of just one month’s rent.' },
+];
+
 export default function Home() {
   const navigate = useNavigate();
+  const reduceMotion = useReducedMotion();
   const [searchQuery, setSearchQuery] = useState('');
 
   const handleSearchSubmit = (e) => {
     e.preventDefault();
-    if (searchQuery.trim()) {
-      navigate(`/rooms?search=${encodeURIComponent(searchQuery)}`);
-    } else {
-      navigate('/rooms');
-    }
+    navigate(searchQuery.trim() ? `/rooms?search=${encodeURIComponent(searchQuery.trim())}` : '/rooms');
   };
 
-  // Extract all rooms from all houses
   const allRooms = houses.flatMap((house) =>
     house.rooms.map((room) => ({
       ...room,
@@ -29,175 +35,138 @@ export default function Home() {
     }))
   );
 
-  // Available now (up to 8 rooms)
-  const availableRooms = allRooms
-    .filter((room) => room.availability === 'Available')
-    .slice(0, 8);
+  const availableRooms = allRooms.filter((room) => room.availability === 'Available');
+  const cheapest = availableRooms.length ? Math.min(...availableRooms.map((r) => r.price)) : null;
+  // Hero mosaic: photos of rooms that are free right now, one per house (big tile first).
+  const heroPhotos = availableRooms
+    .filter((room, i, list) => room.images[0] && list.findIndex((r) => r.houseId === room.houseId) === i)
+    .slice(0, 3);
 
-  const trustSignals = [
-    {
-      icon: Shield,
-      title: 'Verified Listings',
-      desc: 'No ghost listings or fake photos. Deal directly with us.',
-    },
-    {
-      icon: Zap,
-      title: 'Fast Support',
-      desc: 'Dedicated maintenance team resolving house repairs and issues quickly.',
-    },
-    {
-      icon: Sparkles,
-      title: 'Fully Furnished',
-      desc: 'Move in immediately with beds, wardrobes, study stations, and kitchen setups.',
-    },
-    {
-      icon: Coins,
-      title: '1-Month Deposit',
-      desc: 'Affordable move-in rates with as low as one month deposit.',
-    },
-  ];
+  // One orchestrated entrance for the photo mosaic; skipped when the visitor prefers reduced motion.
+  const tileMotion = (i) =>
+    reduceMotion
+      ? {}
+      : {
+          initial: { opacity: 0, scale: 0.96 },
+          animate: { opacity: 1, scale: 1 },
+          transition: { duration: 0.6, delay: 0.1 + i * 0.12, ease: [0.22, 1, 0.36, 1] },
+        };
 
   return (
-    <div className="space-y-20 pb-20">
+    <div className="space-y-20 sm:space-y-24 pb-20">
 
-      {/* 1. HERO SECTION */}
-      <section className="relative bg-gradient-to-b from-cream-200/50 via-cream-100 to-cream-50 pt-16 pb-24 rounded-b-[2rem] border-b border-cream-200/60 overflow-hidden z-0">
-        {/* Animated background blobs */}
-        {/* Left Blob */}
-        <motion.div
-          className="absolute w-[400px] h-[400px] rounded-full bg-sage-300/40 blur-2xl -z-10"
-          animate={{
-            x: [-30, 30, -30],
-            y: [-20, 20, -20],
-            scale: [1, 1.15, 1],
-          }}
-          transition={{
-            duration: 14,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
-          style={{
-            left: "5%",
-            top: "15%",
-          }}
-        />
-        {/* Right Blob */}
-        <motion.div
-          className="absolute w-[350px] h-[350px] rounded-full bg-terracotta-200/45 blur-2xl -z-10"
-          animate={{
-            x: [30, -30, 30],
-            y: [20, -20, 20],
-            scale: [1, 1.15, 1],
-          }}
-          transition={{
-            duration: 16,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
-          style={{
-            right: "5%",
-            top: "10%",
-          }}
-        />
-        {/* Large Centered Shifting Blob */}
-        <motion.div
-          className="absolute w-[500px] h-[500px] rounded-full bg-gradient-to-tr from-cream-300/45 via-sage-200/35 to-terracotta-200/35 blur-3xl -z-10"
-          animate={{
-            x: [-40, 40, -40],
-            y: [-30, 30, -30],
-            scale: [0.9, 1.1, 0.9],
-            rotate: [0, 180, 360],
-          }}
-          transition={{
-            duration: 20,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
-          style={{
-            left: "25%",
-            top: "10%",
-          }}
-        />
+      {/* 1. HERO */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
 
-        {/* Floating subtle wireframe shapes for refined modern look */}
-        <motion.div
-          className="absolute w-12 h-12 rounded-full border-2 border-sage-300/70 -z-10 hidden sm:block"
-          style={{ left: "10%", top: "35%" }}
-          animate={{ y: [0, -15, 0], rotate: 360 }}
-          transition={{ duration: 10, repeat: Infinity, ease: "linear" }}
-        />
-        <motion.div
-          className="absolute w-8 h-8 border-2 border-terracotta-300/60 rounded-lg -z-10 hidden sm:block"
-          style={{ right: "12%", top: "25%" }}
-          animate={{ y: [0, 12, 0], rotate: -360 }}
-          transition={{ duration: 12, repeat: Infinity, ease: "linear" }}
-        />
+          <div className="lg:col-span-6">
+            <h1 className="font-display text-4xl sm:text-5xl xl:text-6xl font-extrabold text-sage-800 tracking-tight leading-[1.05]">
+              Furnished rooms near UTM{cheapest ? `, from RM${cheapest} a month` : ''}.
+            </h1>
+            <p className="mt-5 text-base sm:text-lg text-charcoal-600 font-light leading-relaxed max-w-xl">
+              {houses.length} shared houses across Skudai, Kangkar Pulai, Selesa Jaya and Masai. Pick a room, then ask us on WhatsApp whether it is still free.
+            </p>
 
-        <div className="max-w-4xl mx-auto px-4 text-center">
-          {/* Badge */}
-          <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-sage-100 text-sage-800 border border-sage-200 mb-6 animate-pulse">
-            <span className="w-2 h-2 rounded-full bg-sage-500"></span>
-            Comfortable Living in Johor Bahru
-          </span>
-
-          {/* Title */}
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-charcoal font-serif tracking-tight leading-[1.1] mb-6">
-            Find Your Next Cozy Room at{' '}
-            <span className="text-sage-600 font-serif">Haven Space</span>
-          </h1>
-
-          {/* Description */}
-          <p className="text-base sm:text-lg md:text-xl text-charcoal-600 font-light leading-relaxed max-w-2xl mx-auto mb-10">
-            Browse fully furnished, budget-friendly student and professional co-living rooms near UTM Skudai, Kangkar Pulai, and Selesa Jaya.
-          </p>
-
-          {/* Integrated Search Bar */}
-          <form onSubmit={handleSearchSubmit} className="max-w-xl mx-auto">
-            <div className="flex flex-col sm:flex-row gap-3 bg-white p-2 rounded-2xl shadow-xl border border-cream-200/80">
-              <div className="relative flex-grow flex items-center px-3">
-                <Search className="w-5 h-5 text-sage-400 absolute left-4" />
-                <input
-                  type="text"
-                  placeholder="Search rooms (e.g. Master, Single, UTM Skudai)..."
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full pl-8 pr-4 py-3 bg-transparent text-charcoal placeholder-charcoal-400 focus:outline-none text-sm"
-                />
+            <form onSubmit={handleSearchSubmit} role="search" className="mt-8 max-w-xl">
+              <label htmlFor="home-search" className="sr-only">Search rooms by area, house or room type</label>
+              <div className="flex flex-col sm:flex-row gap-2 bg-white p-2 rounded-2xl border border-cream-300 shadow-sm focus-within:border-sage-400 transition-colors">
+                <div className="relative flex-grow">
+                  <Search aria-hidden="true" className="w-5 h-5 text-sage-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                  <input
+                    id="home-search"
+                    type="search"
+                    placeholder="Area, house or room type"
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                    className="w-full h-12 pl-11 pr-3 bg-transparent text-charcoal placeholder-charcoal-400 focus:outline-none text-base"
+                  />
+                </div>
+                <button
+                  type="submit"
+                  className="h-12 bg-terracotta-500 hover:bg-terracotta-600 text-white font-semibold text-sm px-6 rounded-xl flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                >
+                  Search rooms
+                </button>
               </div>
-              <button
-                type="submit"
-                className="bg-terracotta-500 hover:bg-terracotta-600 text-white font-semibold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center space-x-2 transition-colors active:scale-98"
-              >
-                <span>Find Rooms</span>
-                <ArrowRight className="w-4 h-4" />
-              </button>
+            </form>
+
+            <div className="mt-5 flex flex-wrap items-center gap-2">
+              <span className="text-sm text-charcoal-500 mr-1">Popular areas</span>
+              {AREAS.map((area) => (
+                <Link
+                  key={area}
+                  to={`/rooms?search=${encodeURIComponent(area)}`}
+                  className="inline-flex items-center h-10 px-4 rounded-full border border-sage-200 bg-white text-sm text-sage-700 hover:border-sage-400 hover:bg-sage-50 transition-colors"
+                >
+                  {area}
+                </Link>
+              ))}
             </div>
-          </form>
+          </div>
+
+          {/* Photo mosaic + live availability */}
+          <div className="lg:col-span-6 relative">
+            <div className="grid grid-cols-5 grid-rows-2 gap-3 h-[320px] sm:h-[440px] lg:h-[520px]">
+              {heroPhotos.map((room, i) => (
+                <motion.div
+                  key={room.id}
+                  {...tileMotion(i)}
+                  className={`relative overflow-hidden rounded-3xl bg-cream-200 ${
+                    i === 0 ? 'col-span-3 row-span-2' : 'col-span-2'
+                  }`}
+                >
+                  <img
+                    src={room.images[0]}
+                    alt={`${room.roomNo} at ${room.houseCode}`}
+                    width={i === 0 ? 600 : 400}
+                    height={i === 0 ? 800 : 400}
+                    loading={i === 0 ? 'eager' : 'lazy'}
+                    fetchPriority={i === 0 ? 'high' : 'auto'}
+                    className="absolute inset-0 w-full h-full object-cover"
+                  />
+                  <span className="absolute left-3 top-3 bg-white/90 text-sage-800 text-xs font-medium px-2.5 py-1 rounded-full">
+                    {room.houseCode} · RM{room.price}
+                  </span>
+                </motion.div>
+              ))}
+            </div>
+
+            <a
+              href="#available"
+              className="absolute -bottom-5 left-4 sm:left-auto sm:right-6 bg-sage-800 hover:bg-sage-700 text-white rounded-2xl pl-5 pr-6 py-4 shadow-xl transition-colors"
+            >
+              <span className="flex items-baseline gap-2">
+                <span className="font-display text-3xl font-extrabold leading-none">{availableRooms.length}</span>
+                <span className="text-sm text-sage-100">{availableRooms.length === 1 ? 'room' : 'rooms'} available now</span>
+              </span>
+              {cheapest && <span className="block mt-1 text-xs text-sage-200">Starting from RM{cheapest} a month</span>}
+            </a>
+          </div>
         </div>
       </section>
 
-      {/* 2. AVAILABLE NOW SECTION */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-10">
+      {/* 2. AVAILABLE NOW */}
+      <section id="available" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-8">
           <div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-charcoal font-serif">
-              Available Rooms Now
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-sage-800 tracking-tight">
+              Available now
             </h2>
-            <p className="text-sm text-charcoal-500 font-light mt-1.5">
-              Secure these rooms before they are fully occupied for the semester.
+            <p className="text-sm sm:text-base text-charcoal-500 font-light mt-2 max-w-xl">
+              Rooms you can move into soon. Twin rooms show the price for the single bed that is free.
             </p>
           </div>
           <Link
             to="/rooms"
-            className="group mt-4 sm:mt-0 inline-flex items-center font-semibold text-sm text-terracotta-500 hover:text-terracotta-600 space-x-1"
+            className="group inline-flex items-center gap-1.5 font-semibold text-sm text-terracotta-600 hover:text-terracotta-700 min-h-[44px]"
           >
-            <span>Browse All 31 Rooms</span>
-            <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+            <span>Browse all {allRooms.length} rooms</span>
+            <ArrowRight aria-hidden="true" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
           </Link>
         </div>
 
         {availableRooms.length > 0 ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {availableRooms.map((room) => (
               <RoomCard
                 key={room.id}
@@ -206,54 +175,46 @@ export default function Home() {
                 houseName={room.houseName}
               />
             ))}
+            <Link
+              to="/rooms"
+              className="group flex flex-col justify-center gap-3 rounded-2xl border border-dashed border-sage-300 bg-sage-50/60 hover:bg-sage-50 hover:border-sage-400 p-8 min-h-[220px] transition-colors"
+            >
+              <span className="font-display text-2xl font-extrabold text-sage-800 leading-tight">
+                See all {allRooms.length} rooms
+              </span>
+              <span className="text-sm text-charcoal-600 font-light leading-relaxed">
+                Taken rooms are listed too. Message us and we will tell you when one opens up.
+              </span>
+              <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-terracotta-600">
+                Browse rooms
+                <ArrowRight aria-hidden="true" className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+              </span>
+            </Link>
           </div>
         ) : (
-          <div className="bg-white rounded-2xl p-12 text-center border border-cream-200">
-            <p className="text-charcoal-500 font-medium">All rooms are currently reserved or occupied.</p>
-            <Link to="/rooms" className="text-terracotta-500 font-semibold underline mt-2 block">
-              Browse Waitlist Rooms
-            </Link>
+          <div className="bg-white rounded-2xl p-10 text-center border border-cream-200">
+            <p className="text-charcoal-600 font-medium">Every room is taken right now.</p>
+            <p className="text-sm text-charcoal-500 mt-1">Message us and we will tell you when one opens up.</p>
+            <a
+              href="https://wa.me/601121216740"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center mt-4 min-h-[44px] px-5 rounded-xl bg-sage-500 hover:bg-sage-600 text-white text-sm font-semibold transition-colors"
+            >
+              Ask on WhatsApp
+            </a>
           </div>
         )}
       </section>
 
-      {/* 3. TRUST SIGNALS SECTION */}
-      <section className="bg-sage-50 py-16 border-y border-sage-100/50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-12">
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-charcoal font-serif">
-              Co-Living Made Simple & Secure
-            </h2>
-            <p className="text-sm text-charcoal-500 mt-2 font-light">
-              We manage houses, so you only focus on your studies and work.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {trustSignals.map((sig, idx) => {
-              const Icon = sig.icon;
-              return (
-                <div key={idx} className="bg-white p-6 rounded-2xl border border-cream-200 shadow-sm hover:shadow-md transition-all">
-                  <div className="w-10 h-10 rounded-xl bg-sage-100 flex items-center justify-center mb-4">
-                    <Icon className="w-5 h-5 text-sage-600" />
-                  </div>
-                  <h3 className="text-base font-semibold text-charcoal mb-2">{sig.title}</h3>
-                  <p className="text-xs text-charcoal-500 leading-relaxed font-light">{sig.desc}</p>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* 4. HOUSES GRID SECTION */}
+      {/* 3. HOUSES */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="mb-10 text-center md:text-left">
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-charcoal font-serif">
-            Our Co-Living Houses
+        <div className="mb-8">
+          <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-sage-800 tracking-tight">
+            Our {houses.length} houses
           </h2>
-          <p className="text-sm text-charcoal-500 font-light mt-1.5">
-            Discover our 6 property locations across Skudai and Kangkar Pulai.
+          <p className="text-sm sm:text-base text-charcoal-500 font-light mt-2 max-w-xl">
+            Each room comes with the whole house: kitchen, living room and shared areas, all photographed.
           </p>
         </div>
 
@@ -264,34 +225,50 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 5. CONTACT / CALL-TO-ACTION BANNER */}
+      {/* 4. WHAT YOU GET: one band, not four cards */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="relative bg-sage-800 rounded-3xl overflow-hidden shadow-2xl py-12 px-6 sm:px-12 text-center sm:text-left flex flex-col sm:flex-row sm:items-center sm:justify-between gap-8 border border-sage-700">
-          <div className="absolute right-0 top-0 w-64 h-64 rounded-full bg-sage-700/30 blur-3xl -z-10" />
+        <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-sage-800 tracking-tight mb-8">
+          What you get with every room
+        </h2>
+        <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-y border-sage-200 divide-y sm:divide-y-0 lg:divide-x divide-sage-200">
+          {TRUST.map(({ icon: Icon, title, desc }) => (
+            <li key={title} className="py-6 lg:py-8 lg:px-7 first:lg:pl-0 last:lg:pr-0">
+              <div className="flex items-center gap-2.5 mb-2">
+                <Icon aria-hidden="true" className="w-5 h-5 text-sage-500 flex-shrink-0" />
+                <h3 className="text-base font-semibold text-sage-800">{title}</h3>
+              </div>
+              <p className="text-sm text-charcoal-600 font-light leading-relaxed">{desc}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
 
-          <div className="space-y-3 max-w-xl">
-            <h2 className="text-2xl sm:text-3xl font-bold text-white font-serif">
-              Sedia untuk Menempah Bilik Pilihan Anda?
+      {/* 5. WHATSAPP CTA */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-sage-800 rounded-3xl py-12 px-6 sm:px-12 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-8">
+          <div className="max-w-xl">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+              Sedia untuk menempah bilik pilihan anda?
             </h2>
-            <p className="text-sm sm:text-base text-sage-200 font-light">
+            <p className="mt-3 text-base text-sage-200 font-light">
               Sembang terus dengan admin kami di WhatsApp. Pantas dan telus.
             </p>
           </div>
-
-          <div className="flex flex-col sm:flex-row items-center gap-4 flex-shrink-0">
+          <div className="flex flex-col sm:flex-row gap-3 flex-shrink-0">
             <a
               href="https://wa.me/601121216740"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center bg-terracotta-500 hover:bg-terracotta-600 text-white font-semibold text-sm px-6 py-3.5 rounded-xl shadow-md transition-colors"
+              className="inline-flex items-center justify-center gap-2 min-h-[48px] bg-terracotta-500 hover:bg-terracotta-600 text-white font-semibold text-sm px-6 rounded-xl transition-colors"
             >
-              Hubungi Kami
+              <MessageCircle aria-hidden="true" className="w-4 h-4" />
+              Hubungi kami
             </a>
             <Link
               to="/contact"
-              className="w-full sm:w-auto inline-flex items-center justify-center border border-white/20 hover:border-white/50 text-white hover:bg-white/5 text-sm font-medium px-6 py-3.5 rounded-xl transition-all"
+              className="inline-flex items-center justify-center min-h-[48px] border border-white/30 hover:border-white/60 text-white text-sm font-medium px-6 rounded-xl transition-colors"
             >
-              Inquiry Form
+              Hantar pertanyaan
             </Link>
           </div>
         </div>

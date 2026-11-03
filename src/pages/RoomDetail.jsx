@@ -91,7 +91,7 @@ export default function RoomDetail() {
           {house.facilityImages && house.facilityImages.length > 0 && (
             <div className="space-y-3 pt-4 border-t border-cream-200/80">
               <div>
-                <h2 className="text-lg font-bold text-charcoal font-serif">Home Facilities (Ruang Luar)</h2>
+                <h2 className="text-lg font-bold text-charcoal font-display">Home Facilities (Ruang Luar)</h2>
                 <p className="text-xs text-charcoal-500 font-light mt-0.5">
                   Shared areas at {house.code} — kitchen, living room and more — included with this room.
                 </p>
@@ -116,7 +116,7 @@ export default function RoomDetail() {
               </Link>
             </div>
             
-            <h1 className="text-2xl sm:text-3xl font-extrabold text-charcoal font-serif">
+            <h1 className="text-2xl sm:text-3xl font-extrabold text-charcoal font-display">
               {room.roomNo} <span className="font-normal font-sans text-lg text-charcoal-400">({room.type})</span>
             </h1>
 
@@ -186,7 +186,7 @@ export default function RoomDetail() {
       {otherRooms.length > 0 && (
         <section className="space-y-6 border-t border-cream-200/80 pt-10">
           <div>
-            <h2 className="text-xl sm:text-2xl font-bold text-charcoal font-serif">Other Rooms in {house.code}</h2>
+            <h2 className="text-xl sm:text-2xl font-bold text-charcoal font-display">Other Rooms in {house.code}</h2>
             <p className="text-xs text-charcoal-500 font-light mt-1">
               Explore alternative layouts inside this building block.
             </p>

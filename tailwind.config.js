@@ -59,6 +59,7 @@ export default {
       },
       fontFamily: {
         sans: ['Poppins', 'Inter', 'sans-serif'],
+        display: ['"Bricolage Grotesque"', 'Poppins', 'sans-serif'],
       }
     },
   },

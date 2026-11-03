@@ -247,7 +247,7 @@ export default function BrowseRooms() {
         <Breadcrumb items={[{ label: 'Browse Rooms', path: '/rooms' }]} />
         <div className="flex flex-col md:flex-row md:items-end md:justify-between mt-2 gap-4">
           <div>
-            <h1 className="text-3xl font-extrabold text-charcoal font-serif">Room rental directory</h1>
+            <h1 className="text-3xl font-extrabold text-charcoal font-display">Room rental directory</h1>
             <p className="text-sm text-charcoal-500 mt-1 font-light">
               Showing {filteredRooms.length} of {allRooms.length} rentable rooms across Johor Bahru.
             </p>

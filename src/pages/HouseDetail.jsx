@@ -67,7 +67,7 @@ export default function HouseDetail() {
           {/* Core Info */}
           <div className="p-8 sm:p-10 flex flex-col justify-between space-y-6">
             <div className="space-y-4">
-              <h1 className="text-3xl font-extrabold text-charcoal font-serif tracking-tight leading-tight">
+              <h1 className="text-3xl font-extrabold text-charcoal font-display tracking-tight leading-tight">
                 {house.fullTitle}
               </h1>
 
@@ -132,7 +132,7 @@ export default function HouseDetail() {
       {/* Rooms listings grid inside house */}
       <section className="space-y-6">
         <div>
-          <h2 className="text-2xl font-extrabold text-charcoal font-serif">Rooms in {house.code}</h2>
+          <h2 className="text-2xl font-extrabold text-charcoal font-display">Rooms in {house.code}</h2>
           <p className="text-xs text-charcoal-500 font-light mt-1">
             Browse through the available rooms in this block. Deal direct with management.
           </p>
