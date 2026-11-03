@@ -163,8 +163,8 @@ const houses = [
         "id": "hs2-r1",
         "roomNo": "Bilik Master Twin",
         "type": "Dua Katil Single",
-        "price": 500,
-        "availability": "Not Available",
+        "price": 290,
+        "availability": "Available",
         "amenities": [
           "Air-Conditioning",
           "Wardrobe",
@@ -175,8 +175,9 @@ const houses = [
           "/images/HS 2 - Blok D Pulai Utama/Bilik Master Twin/053338ea-b91d-49ed-911d-8828d2bae3f0.jpg",
           "/images/HS 2 - Blok D Pulai Utama/Bilik Master Twin/6f664f00-1f32-4f30-a8a2-e3f8dc9c1f64.jpg"
         ],
-        "description": "Harga mampu milik untuk pelajar. Bil utiliti air dan elektrik termasuk sekali (+ berhawa dingin).",
-        "pricePerPerson": 290
+        "description": "Harga mampu milik untuk pelajar. Bil utiliti air dan elektrik termasuk sekali (+ berhawa dingin). Nota: Bilik ini sudah dihuni oleh seorang penyewa. Hanya satu katil kosong ditawarkan kepada penyewa lain pada harga RM290 sebulan (seorang). Harga penuh bilik: RM500 sebulan.",
+        "bedOnly": true,
+        "fullRoomPrice": 500
       },
       {
         "id": "hs2-r2",
@@ -332,8 +333,8 @@ const houses = [
         "id": "hs3-r4",
         "roomNo": "Bilik Twin Sharing",
         "type": "Dua Katil Single",
-        "price": 650,
-        "availability": "Not Available",
+        "price": 350,
+        "availability": "Available",
         "amenities": [
           "Air-conditioning",
           "Two Single Beds",
@@ -345,8 +346,9 @@ const houses = [
           "/images/HS 3 - Blok C Pulai Flora/Bilik Twin Sharing RM350 650/49e4d6f1-54c2-45a5-9847-b3bf13cb8ed8.jpg",
           "/images/HS 3 - Blok C Pulai Flora/Bilik Twin Sharing RM350 650/f20089c7-0a4e-4ac9-b5ef-13e73d3d0590.jpg"
         ],
-        "description": "Bilik harga berpatutan sesuai untuk 2 pax. Harga untuk seorang RM 350 jika ambil whole room.",
-        "pricePerPerson": 350
+        "description": "Bilik harga berpatutan sesuai untuk 2 pax. Harga untuk seorang RM 350 jika ambil whole room. Nota: Bilik ini sudah dihuni oleh seorang penyewa. Hanya satu katil kosong ditawarkan kepada penyewa lain pada harga RM350 sebulan (seorang). Harga penuh bilik: RM650 sebulan.",
+        "bedOnly": true,
+        "fullRoomPrice": 650
       }
     ],
     "facilityImages": [
@@ -389,7 +391,7 @@ const houses = [
         "roomNo": "Bilik Twin Sharing",
         "type": "Dua Katil Single",
         "price": 550,
-        "availability": "Available",
+        "availability": "Not Available",
         "amenities": [
           "Ceiling Fan",
           "Wardrobe",
@@ -426,7 +428,7 @@ const houses = [
         "roomNo": "Bilik Kecil 1",
         "type": "Bilik Single",
         "price": 490,
-        "availability": "Not Available",
+        "availability": "Available",
         "amenities": [
           "Fan",
           "Single Bed",
@@ -517,7 +519,7 @@ const houses = [
         "roomNo": "Bilik Besar 1 (Balkoni)",
         "type": "Katil Queen",
         "price": 650,
-        "availability": "Available",
+        "availability": "Not Available",
         "amenities": [
           "Air-Conditioning",
           "Shared Bathroom with water heater",
@@ -680,7 +682,7 @@ const houses = [
         "roomNo": "Bilik Medium",
         "type": "Katil Single",
         "price": 550,
-        "availability": "Not Available",
+        "availability": "Available",
         "amenities": [
           "Ceiling Fan",
           "Wardrobe",
@@ -736,7 +738,7 @@ const houses = [
         "roomNo": "Bilik Besar Bawah",
         "type": "Katil Queen",
         "price": 650,
-        "availability": "Available",
+        "availability": "Not Available",
         "amenities": [
           "WiFi",
           "Wall fan",
@@ -756,7 +758,7 @@ const houses = [
         "roomNo": "Bilik Kecil Bawah",
         "type": "Katil Single",
         "price": 550,
-        "availability": "Available",
+        "availability": "Not Available",
         "amenities": [
           "WiFi",
           "Wall fan",
@@ -776,7 +778,7 @@ const houses = [
         "roomNo": "Bilik Besar Atas",
         "type": "Katil Queen",
         "price": 650,
-        "availability": "Available",
+        "availability": "Not Available",
         "amenities": [
           "WiFi",
           "Wall fan",
@@ -796,7 +798,7 @@ const houses = [
         "roomNo": "Bilik Tengah Atas",
         "type": "Katil Queen",
         "price": 590,
-        "availability": "Available",
+        "availability": "Not Available",
         "amenities": [
           "WiFi",
           "Wall fan",
@@ -816,7 +818,7 @@ const houses = [
         "roomNo": "Bilik Kecil Atas",
         "type": "Katil Single",
         "price": 490,
-        "availability": "Available",
+        "availability": "Not Available",
         "amenities": [
           "WiFi",
           "Wall fan",

@@ -122,8 +122,16 @@ export default function RoomDetail() {
 
             <div className="flex items-baseline space-x-1">
               <span className="text-3xl font-extrabold text-sage-600">RM {room.price}</span>
-              <span className="text-xs text-charcoal-400">/ month{room.pricePerPerson ? ' (whole room)' : ''}</span>
+              <span className="text-xs text-charcoal-400">
+                / month{room.bedOnly ? ' (per bed)' : room.pricePerPerson ? ' (whole room)' : ''}
+              </span>
             </div>
+            {room.bedOnly && (
+              <p className="text-xs text-terracotta-600 bg-terracotta-50 border border-terracotta-100 rounded-lg px-3 py-2 leading-relaxed">
+                1 bed available — another tenant already lives in this room.
+                {room.fullRoomPrice ? ` Whole-room price: RM ${room.fullRoomPrice}/month.` : ''}
+              </p>
+            )}
             {room.pricePerPerson && (
               <p className="text-xs text-charcoal-500">
                 or <span className="font-semibold text-sage-600">RM {room.pricePerPerson}</span> / month per person (sharing)
