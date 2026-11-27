@@ -643,7 +643,7 @@ const houses = [
         "roomNo": "Bilik Kecil Bawah",
         "type": "Katil Single",
         "price": 550,
-        "availability": "Not Available",
+        "availability": "Available",
         "amenities": [
           "WiFi",
           "Wall fan",
